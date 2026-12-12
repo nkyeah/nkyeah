@@ -21,8 +21,15 @@ class PondTests(unittest.TestCase):
             self.assertEqual(len(days), 176+offset)
             self.assertEqual(days[-1][0], end)
 
+    def test_local_sunday_rollover(self):
+        midnight = dt.datetime(2026, 12, 12, 16, tzinfo=dt.timezone.utc)
+        self.assertEqual(pond.query_dates(midnight - dt.timedelta(seconds=1)),
+                         {'start': '2026-06-14T00:00:00Z', 'end': '2026-12-12T23:59:59Z'})
+        self.assertEqual(pond.query_dates(midnight),
+                         {'start': '2026-06-21T00:00:00Z', 'end': '2026-12-13T23:59:59Z'})
+
     def test_checked_source(self):
-        today = dt.datetime.now(dt.timezone.utc).date()
+        today = dt.datetime.now(pond.PROFILE_TZ).date()
         rows = [{'date': str(today), 'contributionCount': 10}]
         cal = {'totalContributions': 10, 'weeks': [{'contributionDays': rows}]}
         payload = {'data': {'user': {'contributionsCollection': {'contributionCalendar': cal}}}}
@@ -30,6 +37,8 @@ class PondTests(unittest.TestCase):
             result = request.return_value.__enter__.return_value
             result.read.return_value = json.dumps(payload)
             self.assertEqual(pond.download('sample'), {str(today): 10})
+            variables = json.loads(request.call_args.args[0].data)['variables']
+            self.assertEqual(variables['end'], f'{today}T23:59:59Z')
             cal['totalContributions'] = 0
             result.read.return_value = json.dumps(payload)
             with self.assertRaises(ValueError):

@@ -15,12 +15,13 @@ from drawing import at, group, palette, sketch, symbols, text, use
 from motion import style
 
 COLUMNS = 26
+PROFILE_TZ = dt.timezone(dt.timedelta(hours=8))
 THRESHOLDS = (1, 5, 20, 50)
 MONTHS = 'Jan Feb Mar Apr May Jun Jul Aug Sep Oct Nov Dec'.split()
 QUERY = """
-query calendar($login: String!) {
+query calendar($login: String!, $start: DateTime!, $end: DateTime!) {
   user(login: $login) {
-    contributionsCollection {
+    contributionsCollection(from: $start, to: $end) {
       contributionCalendar {
         totalContributions
         weeks { contributionDays { date contributionCount } }
@@ -31,9 +32,20 @@ query calendar($login: String!) {
 """
 
 
+def first_sunday(last):
+    return last - dt.timedelta(days=(last.weekday()+1) % 7 + 7*(COLUMNS-1))
+
+
+def query_dates(now):
+    # Select GitHub date labels through today's date in Beijing, even on UTC runners.
+    last = now.astimezone(PROFILE_TZ).date()
+    return {'start': f'{first_sunday(last)}T00:00:00Z', 'end': f'{last}T23:59:59Z'}
+
+
 def download(login):
+    dates = query_dates(dt.datetime.now(dt.timezone.utc))
     req = Request('https://api.github.com/graphql', json.dumps({
-        'query': QUERY, 'variables': {'login': login}
+        'query': QUERY, 'variables': {'login': login, **dates}
     }).encode(), {'Authorization': 'Bearer ' + os.environ['GITHUB_TOKEN'],
                   'Content-Type': 'application/json', 'User-Agent': 'commit-pond'})
     with urlopen(req, timeout=30) as response:
@@ -45,9 +57,8 @@ def download(login):
     counts = {d['date']: d['contributionCount'] for d in rows}
     if len(counts) != len(rows) or sum(counts.values()) != calendar['totalContributions']:
         raise ValueError('Inconsistent calendar')
-    latest = dt.date.fromisoformat(max(counts))
-    if abs((dt.datetime.now(dt.timezone.utc).date() - latest).days) > 1:
-        raise ValueError('Outdated GitHub calendar')
+    if not counts or max(counts) != dates['end'][:10]:
+        raise ValueError('Unexpected end date in GitHub calendar')
     return counts
 
 
@@ -56,7 +67,7 @@ def calendar_window(raw):
     if not by_day or not all(type(n) is int and n >= 0 for n in by_day.values()):
         raise ValueError('Missing or invalid daily totals')
     last = max(by_day)
-    first = last - dt.timedelta(days=(last.weekday()+1) % 7 + 7*(COLUMNS-1))
+    first = first_sunday(last)
     dates = [first + dt.timedelta(days=d) for d in range((last-first).days + 1)]
     if any(day not in by_day for day in dates):
         raise ValueError('Incomplete calendar, refusing to fill gaps with empty days')
