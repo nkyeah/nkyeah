@@ -1,0 +1,67 @@
+name: Commit Pond
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'scripts/**'
+      - '.github/workflows/pond.yml'
+  schedule:
+    - cron: '23 0 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: profile-pond
+  cancel-in-progress: false
+
+jobs:
+  render:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+        with:
+          persist-credentials: false
+
+      - name: Check calendar positions and artwork
+        run: python3 -m unittest discover -s scripts
+
+      - name: Read contribution counts and draw four SVGs
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: python3 scripts/pond.py
+
+      - name: Publish to pond-output
+        env:
+          GH_TOKEN: ${{ github.token }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          files=(pond.svg pond-dark.svg pond-mobile.svg pond-dark-mobile.svg)
+          for file in "${files[@]}"; do test -s "dist/$file"; done
+
+          # Keep generated commits off the profile's main branch.
+          target="$RUNNER_TEMP/pond-output"
+          git init --quiet -b pond-output "$target"
+          cd "$target"
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git config credential.helper '!gh auth git-credential'
+          git remote add origin "$GITHUB_SERVER_URL/$GITHUB_REPOSITORY.git"
+          current="$(git ls-remote --heads origin refs/heads/pond-output)"
+          if [[ -n "$current" ]]; then
+            git fetch --quiet --depth=1 origin refs/heads/pond-output
+            git switch --quiet --detach FETCH_HEAD
+          fi
+          for file in "${files[@]}"; do cp "$GITHUB_WORKSPACE/dist/$file" "$file"; done
+          git add -- "${files[@]}"
+          if git diff --cached --quiet; then
+            echo 'The pond is up to date.'
+            exit 0
+          fi
+          git commit --quiet -m "Refresh Commit Pond"
+          git push origin HEAD:refs/heads/pond-output

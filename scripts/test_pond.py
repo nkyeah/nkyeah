@@ -1,0 +1,90 @@
+"""Offline checks for dates, data integrity, both themes and both layouts."""
+import datetime as dt
+import json
+import unittest
+from unittest.mock import patch
+from xml.etree import ElementTree as ET
+
+import pond
+
+
+def samples(end, fill=0):
+    return {str(end-dt.timedelta(days=i)): fill for i in range(370)}
+
+
+class PondTests(unittest.TestCase):
+    def test_current_week(self):
+        for offset in range(7):
+            end = dt.date(2026, 12, 13)+dt.timedelta(days=offset)
+            days = pond.calendar_window(samples(end))
+            self.assertEqual(days[0][0].weekday(), 6)
+            self.assertEqual(len(days), 176+offset)
+            self.assertEqual(days[-1][0], end)
+
+    def test_checked_source(self):
+        today = dt.datetime.now(dt.timezone.utc).date()
+        rows = [{'date': str(today), 'contributionCount': 10}]
+        cal = {'totalContributions': 10, 'weeks': [{'contributionDays': rows}]}
+        payload = {'data': {'user': {'contributionsCollection': {'contributionCalendar': cal}}}}
+        with patch.dict('os.environ', {'GITHUB_TOKEN': 'offline'}), patch('pond.urlopen') as request:
+            result = request.return_value.__enter__.return_value
+            result.read.return_value = json.dumps(payload)
+            self.assertEqual(pond.download('sample'), {str(today): 10})
+            cal['totalContributions'] = 0
+            result.read.return_value = json.dumps(payload)
+            with self.assertRaises(ValueError):
+                pond.download('sample')
+
+    def test_bad_source(self):
+        end = dt.date(2026, 12, 13)
+        raw = samples(end)
+        for invalid in (None, -3, '4', True):
+            raw[str(end)] = invalid
+            with self.assertRaises(ValueError):
+                pond.calendar_window(raw)
+        raw = samples(end)
+        del raw['2026-10-14']
+        with self.assertRaises(ValueError):
+            pond.calendar_window(raw)
+
+    def test_svg(self):
+        end = dt.date(2028, 3, 4)
+        raw = samples(end)
+        values = [0,1,4,5,19,20,49,50,208]
+        for i,n in enumerate(values):
+            raw[str(end-dt.timedelta(days=8-i))] = n
+        days = pond.calendar_window(raw)
+        for mobile in (False, True):
+            for night in (False, True):
+                with self.subTest(mobile=mobile,night=night):
+                    svg = pond.render(days, night, mobile)
+                    root = ET.fromstring(svg)
+                    cells = root.findall('.//*[@data-day]')
+                    self.assertEqual([(c.get('data-day'),int(c.get('data-count'))) for c in cells],
+                                     [(str(d),n) for d,n in days])
+                    self.assertEqual(len(cells), 182)
+                    self.assertEqual(cells[-5].get('data-day'), '2028-02-29')
+                    self.assertIn(f'{sum(values)} contributions', root[0].text)
+                    self.assertIn('Peak: 208 on 2028-03-04.', root[1].text)
+                    self.assertIn('prefers-reduced-motion',svg)
+                    self.assertNotIn('<script', svg)
+                    ids = [e.get('id') for e in root.iter() if e.get('id')]
+                    self.assertEqual(len(ids),len(set(ids)))
+                    for elem in root.iter():
+                        href = elem.get('href')
+                        if href:
+                            self.assertIn(href,['#'+ident for ident in ids])
+                    found = [c.find('.//{*}use').get('href') for c in cells[-8:]]
+                    self.assertEqual(found, ['#fish0','#fish0','#fish1','#fish1',
+                                             '#fish2','#fish2','#fish3','#fish3'])
+
+    def test_no_activity(self):
+        days = pond.calendar_window(samples(dt.date(2026, 1, 1)))
+        svg = pond.render(days, False)
+        self.assertNotIn('class="peak"',svg)
+        self.assertNotIn('class="swim ',svg)
+        self.assertIn('0 contributions',svg)
+
+
+if __name__ == '__main__':
+    unittest.main()
