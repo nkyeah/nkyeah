@@ -78,19 +78,11 @@ def date_label(day):
     return f'{MONTHS[day.month-1]} {day.day}'
 
 
-def masthead(days, best, mobile):
-    total = sum(n for _, n in days)
-    left, y, h, small = (21, 40, 30, 15.5) if mobile else (42, 86, 48, 21)
-    baseline = y + (26 if mobile else 37)
-    title = text(left, y, 'Commit Pond', h, 600, 'ink', tracking=-h*.045)
-    info = text(left, baseline, f'{total:,} contributions in 26 weeks', small, tracking=-.35)
-    if not total:
-        return title + info
-    day, count = best
-    peak = text(left, baseline, f'{date_label(day)}  ·  {count:,} contributions',
-                small, 500, 'blue', tracking=-.35)
-    return (title + group(info, 'class="total"')
-            + group(peak,'class="peak" opacity="0"'))
+def fishing_pair(c, width, mobile):
+    # Mirror the same drawing around the pond. Each angler has its own clock.
+    x, y, scale = (13, 10, .468) if mobile else (60, 14, 1.1)
+    side = at(x, y, sketch(c), scale)
+    return side + group(side, f'class="opposite" transform="translate({width} 0) scale(-1 1)"')
 
 
 def school(days, best, c, mobile, top):
@@ -123,51 +115,37 @@ def school(days, best, c, mobile, top):
     return ''.join(labels + cells)
 
 
-def legend(c, days, mobile):
+def date_range(days):
     first, last = days[0][0], days[-1][0]
     since = date_label(first)
     if first.year != last.year:
         since += f', {first.year}'
     dates = f'{since} – {date_label(last)}, {last.year}'
-    y = 605 if mobile else 436
-    items = []
-    if not mobile:
-        items.append(text(42,y, dates,16, tracking=-.18))
-    locations = (36,90,153,220,293) if mobile else (530,589,665,746,837)
-    for i,x in enumerate(locations):
-        glyph = use(f'fish{i-1}') if i else f'<circle r="2.6" fill="{c["quiet"]}"/>'
-        items.append(at(x,y-5,glyph,.87 if mobile else 1))
-        name = f'{THRESHOLDS[i-1]}+' if i else '0'
-        items.append(text(x+(16 if i else 10),y,name,14 if mobile else 16))
-    return ''.join(items)
+    return text(480, 429, dates, 16, anchor='middle', tracking=-.18)
 
 
 def render(days, night, mobile=False):
-    total = sum(n for _,n in days)
     best = max(days, key=lambda d: d[1])
-    title = f'Commit Pond · {total:,} contributions'
-    desc = (f'{days[0][0]} to {days[-1][0]}. A line drawing of a cat fishing. '
+    title = 'GitHub contribution calendar'
+    desc = (f'{days[0][0]} to {days[-1][0]}. Two cats fish from opposite banks. '
             'One column per week, Sunday at the top. A dot means no activity. '
             'Each fish represents one active day. Fish grow larger and turn '
             'from outlines to solid blue at 1, 5, 20 and 50 contributions.')
-    if total:
-        desc += f' Peak: {best[1]:,} on {best[0]}.'
     c = palette(night)
     if mobile:
-        width,height = 380,630
-        art = at(82,86,sketch(c),.74)
-        grid = school(days[:91],best,c,True,240) + school(days[91:],best,c,True,430)
+        width,height = 380,476
+        grid = school(days[:91],best,c,True,130) + school(days[91:],best,c,True,320)
     else:
-        width,height = 960,472
-        art = at(542,17,sketch(c))
-        grid = school(days,best,c,False,228)
+        width,height = 960,450
+        grid = school(days,best,c,False,232) + date_range(days)
+    art = fishing_pair(c,width,mobile)
     svg = (f'<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" '
            f'viewBox="0 0 {width} {height}" width="{width}" height="{height}" '
            'role="img" aria-labelledby="title desc" stroke-linejoin="round" stroke-linecap="round">\n'
            f'<title id="title">{title}</title><desc id="desc">{desc}</desc>\n'
            f'<defs>{symbols(c)}</defs>{style(c)}\n'
            f'<rect width="{width}" height="{height}" fill="{c["paper"]}"/>\n'
-           + masthead(days,best,mobile) + art + grid + legend(c,days,mobile) + '</svg>\n')
+           + art + grid + '</svg>\n')
     ET.fromstring(svg)
     return svg
 

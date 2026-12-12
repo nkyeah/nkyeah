@@ -18,7 +18,7 @@ def style(c):
     return '<style>' + arc() + """
     text{font-family:-apple-system,BlinkMacSystemFont,"SF Pro Display","Helvetica Neue",Arial,sans-serif;
          font-variant-numeric:tabular-nums}
-    .ink{fill:INK}.muted{fill:MUTED}.blue{fill:BLUE}
+    .muted{fill:MUTED}
     @keyframes tail{0%,100%{transform:rotate(0)}48%{transform:rotate(5deg)}}
     @keyframes blink{0%,12%,15%,74%,77%,100%{transform:scaleY(1)}
                      13.5%,75.5%{transform:scaleY(.1)}}
@@ -28,8 +28,6 @@ def style(c):
                    13%,30%,44%,73%{transform:translateY(-2px)}
                    28%,42%,84%{transform:translateY(2px)}}
     @keyframes ripple{0%,100%{transform:scaleX(.91)}50%{transform:scaleX(1.09)}}
-    @keyframes total{0%,30%,63%,100%{opacity:1}33%,60%{opacity:0}}
-    @keyframes peak{0%,33%,60%,100%{opacity:0}36%,57%{opacity:1}}
     @keyframes pulse{0%,31%,59%,100%{transform:scale(.7);opacity:0}
                      35%,47%{transform:scale(.87);opacity:.88}
                      45%,57%{transform:scale(1.25);opacity:0}}
@@ -51,9 +49,12 @@ def style(c):
       .splash{animation:drop 10s ease-out infinite}
       .ring{animation:ring 10s ease-out infinite}
       .first{animation-delay:2.87s}.second{animation-delay:4.23s}
-      .total{animation:total 10s infinite}.peak{animation:peak 10s infinite}
+      .opposite .jump,.opposite .head,.opposite .bob{animation-delay:-5s}
+      .opposite .first{animation-delay:-2.13s}.opposite .second{animation-delay:-.77s}
+      .opposite .eyes{animation-delay:-2s}
+      .opposite .tail,.opposite .ripples{animation-delay:-1.75s}
       .pulse{animation:pulse 10s infinite}
       .swim{animation:floatFish 5s ease-in-out infinite}
       .s1{animation-delay:-1.25s}.s2{animation-delay:-2.5s}.s3{animation-delay:-3.75s}
     }
-    </style>""".replace('INK',c['ink']).replace('MUTED',c['muted']).replace('BLUE',c['blue'])
+    </style>""".replace('MUTED',c['muted'])

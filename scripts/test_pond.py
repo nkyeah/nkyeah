@@ -73,8 +73,14 @@ class PondTests(unittest.TestCase):
                                      [(str(d),n) for d,n in days])
                     self.assertEqual(len(cells), 182)
                     self.assertEqual(cells[-5].get('data-day'), '2028-02-29')
-                    self.assertIn(f'{sum(values)} contributions', root[0].text)
-                    self.assertIn('Peak: 208 on 2028-03-04.', root[1].text)
+                    self.assertEqual(len(root.findall('.//*[@class="head"]')), 2)
+                    self.assertEqual(len(root.findall('.//*[@class="jump"]')), 2)
+                    labels = [e.text for e in root.findall('.//{*}text')]
+                    for label in labels:
+                        self.assertNotIn('Commit Pond', label)
+                        self.assertNotIn('contributions', label)
+                        self.assertNotIn(label, ('0','1+','5+','20+','50+'))
+                    self.assertEqual(len(root.findall('.//{*}use')), len(values)-1)
                     self.assertIn('prefers-reduced-motion',svg)
                     self.assertNotIn('<script', svg)
                     ids = [e.get('id') for e in root.iter() if e.get('id')]
@@ -92,7 +98,7 @@ class PondTests(unittest.TestCase):
         svg = pond.render(days, False)
         self.assertNotIn('class="peak"',svg)
         self.assertNotIn('class="swim ',svg)
-        self.assertIn('0 contributions',svg)
+        self.assertEqual(len(ET.fromstring(svg).findall('.//*[@data-count="0"]')),len(days))
 
 
 if __name__ == '__main__':
