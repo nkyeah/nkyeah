@@ -1,0 +1,611 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 380 630" width="380" height="630" role="img" aria-labelledby="title desc" stroke-linejoin="round" stroke-linecap="round">
+<title id="title">Commit Pond · 1,712 contributions</title><desc id="desc">2026-06-14 to 2026-12-12. A line drawing of a cat fishing. One column per week, Sunday at the top. A dot means no activity. Each fish represents one active day. Fish grow larger and turn from outlines to solid blue at 1, 5, 20 and 50 contributions. Peak: 208 on 2026-10-18.</desc>
+<defs><g id="fish0" stroke="#8097b1" stroke-width="1.95" fill="#0d1117"><g transform="translate(0 0) scale(0.77)">
+          <path d="M4 0 C6 -1.2 7.2 -2.65 9.2 -3.7 Q10.3 -4.3 10 -2.9
+                   Q9.25 0 10 2.9 Q10.3 4.3 9.2 3.7 Q6.6 2.25 4 0Z"/>
+          <path d="M4.5 0 C1.4 -5.8 -5.35 -6.6 -9.55 -.85 Q-10.2 0 -9.55 .85
+                   C-5.35 6.6 1.4 5.8 4.5 0Z"/>
+          <circle cx="-5.6" cy="-.42" r="1.03" fill="#8097b1" stroke="none"/></g>
+</g>
+<g id="fish1" stroke="#78bafa" stroke-width="1.85" fill="#0d1117"><g transform="translate(0 0) scale(0.88)">
+          <path d="M4 0 C6 -1.2 7.2 -2.65 9.2 -3.7 Q10.3 -4.3 10 -2.9
+                   Q9.25 0 10 2.9 Q10.3 4.3 9.2 3.7 Q6.6 2.25 4 0Z"/>
+          <path d="M4.5 0 C1.4 -5.8 -5.35 -6.6 -9.55 -.85 Q-10.2 0 -9.55 .85
+                   C-5.35 6.6 1.4 5.8 4.5 0Z"/>
+          <circle cx="-5.6" cy="-.42" r="1.03" fill="#78bafa" stroke="none"/></g>
+</g>
+<g id="fish2" stroke="#539fff" stroke-width="1.15" fill="#539fff"><g transform="translate(0 0) scale(0.97)">
+          <path d="M4 0 C6 -1.2 7.2 -2.65 9.2 -3.7 Q10.3 -4.3 10 -2.9
+                   Q9.25 0 10 2.9 Q10.3 4.3 9.2 3.7 Q6.6 2.25 4 0Z"/>
+          <path d="M4.5 0 C1.4 -5.8 -5.35 -6.6 -9.55 -.85 Q-10.2 0 -9.55 .85
+                   C-5.35 6.6 1.4 5.8 4.5 0Z"/>
+          <circle cx="-5.6" cy="-.42" r="1.03" fill="#0d1117" stroke="none"/></g>
+</g>
+<g id="fish3" stroke="#2689ff" stroke-width="1.3" fill="#2689ff"><g transform="translate(0 0) scale(1.07)">
+          <path d="M4 0 C6 -1.2 7.2 -2.65 9.2 -3.7 Q10.3 -4.3 10 -2.9
+                   Q9.25 0 10 2.9 Q10.3 4.3 9.2 3.7 Q6.6 2.25 4 0Z"/>
+          <path d="M4.5 0 C1.4 -5.8 -5.35 -6.6 -9.55 -.85 Q-10.2 0 -9.55 .85
+                   C-5.35 6.6 1.4 5.8 4.5 0Z"/>
+          <circle cx="-5.6" cy="-.42" r="1.03" fill="#0d1117" stroke="none"/></g>
+</g>
+<clipPath id="above"><rect x="-50" y="-40" width="500" height="170"/></clipPath></defs><style>@keyframes catchFish{0%,28%{opacity:0;transform:translate(325px,151px) rotate(70deg)}28.40%{opacity:1;transform:translate(322.05px,143.30px) rotate(68.54deg)}28.80%{opacity:1;transform:translate(319.10px,135.99px) rotate(67.47deg)}29.20%{opacity:1;transform:translate(316.15px,129.08px) rotate(66.28deg)}29.60%{opacity:1;transform:translate(313.20px,122.56px) rotate(64.98deg)}30.00%{opacity:1;transform:translate(310.25px,116.44px) rotate(63.53deg)}30.40%{opacity:1;transform:translate(307.30px,110.71px) rotate(61.92deg)}30.80%{opacity:1;transform:translate(304.35px,105.38px) rotate(60.12deg)}31.20%{opacity:1;transform:translate(301.40px,100.44px) rotate(58.10deg)}31.60%{opacity:1;transform:translate(298.45px,95.90px) rotate(55.83deg)}32.00%{opacity:1;transform:translate(295.50px,91.75px) rotate(53.25deg)}32.40%{opacity:1;transform:translate(292.55px,88.00px) rotate(50.31deg)}32.80%{opacity:1;transform:translate(289.60px,84.64px) rotate(46.97deg)}33.20%{opacity:1;transform:translate(286.65px,81.68px) rotate(43.15deg)}33.60%{opacity:1;transform:translate(283.70px,79.11px) rotate(38.78deg)}34.00%{opacity:1;transform:translate(280.75px,76.94px) rotate(33.80deg)}34.40%{opacity:1;transform:translate(277.80px,75.16px) rotate(28.17deg)}34.80%{opacity:1;transform:translate(274.85px,73.78px) rotate(21.89deg)}35.20%{opacity:1;transform:translate(271.90px,72.79px) rotate(14.99deg)}35.60%{opacity:1;transform:translate(268.95px,72.20px) rotate(7.63deg)}36.00%{opacity:1;transform:translate(266.00px,72.00px) rotate(0.00deg)}36.40%{opacity:1;transform:translate(263.05px,72.20px) rotate(-7.63deg)}36.80%{opacity:1;transform:translate(260.10px,72.79px) rotate(-14.99deg)}37.20%{opacity:1;transform:translate(257.15px,73.78px) rotate(-21.89deg)}37.60%{opacity:1;transform:translate(254.20px,75.16px) rotate(-28.17deg)}38.00%{opacity:1;transform:translate(251.25px,76.94px) rotate(-33.80deg)}38.40%{opacity:1;transform:translate(248.30px,79.11px) rotate(-38.78deg)}38.80%{opacity:1;transform:translate(245.35px,81.68px) rotate(-43.15deg)}39.20%{opacity:1;transform:translate(242.40px,84.64px) rotate(-46.97deg)}39.60%{opacity:1;transform:translate(239.45px,88.00px) rotate(-50.31deg)}40.00%{opacity:1;transform:translate(236.50px,91.75px) rotate(-53.25deg)}40.40%{opacity:1;transform:translate(233.55px,95.90px) rotate(-55.83deg)}40.80%{opacity:1;transform:translate(230.60px,100.44px) rotate(-58.10deg)}41.20%{opacity:1;transform:translate(227.65px,105.38px) rotate(-60.12deg)}41.60%{opacity:1;transform:translate(224.70px,110.71px) rotate(-61.92deg)}42.00%{opacity:1;transform:translate(221.75px,116.44px) rotate(-63.53deg)}42.40%{opacity:1;transform:translate(218.80px,122.56px) rotate(-64.98deg)}42.80%{opacity:1;transform:translate(215.85px,129.08px) rotate(-66.28deg)}43.20%{opacity:1;transform:translate(212.90px,135.99px) rotate(-67.47deg)}43.60%{opacity:1;transform:translate(209.95px,143.30px) rotate(-68.54deg)}44%,100%{opacity:0;transform:translate(207px,151px) rotate(-70deg)}}
+    text{font-family:-apple-system,BlinkMacSystemFont,"SF Pro Display","Helvetica Neue",Arial,sans-serif;
+         font-variant-numeric:tabular-nums}
+    .ink{fill:#f5f5f7}.muted{fill:#a6aab2}.blue{fill:#409cff}
+    @keyframes tail{0%,100%{transform:rotate(0)}48%{transform:rotate(5deg)}}
+    @keyframes blink{0%,12%,15%,74%,77%,100%{transform:scaleY(1)}
+                     13.5%,75.5%{transform:scaleY(.1)}}
+    @keyframes watch{0%,29%,47%,100%{transform:rotate(0)}
+                     35%,38%{transform:rotate(-5deg)}}
+    @keyframes bob{0%,24%,41%,55%,100%{transform:translateY(0)}
+                   13%,30%,44%,73%{transform:translateY(-2px)}
+                   28%,42%,84%{transform:translateY(2px)}}
+    @keyframes ripple{0%,100%{transform:scaleX(.91)}50%{transform:scaleX(1.09)}}
+    @keyframes total{0%,30%,63%,100%{opacity:1}33%,60%{opacity:0}}
+    @keyframes peak{0%,33%,60%,100%{opacity:0}36%,57%{opacity:1}}
+    @keyframes pulse{0%,31%,59%,100%{transform:scale(.7);opacity:0}
+                     35%,47%{transform:scale(.87);opacity:.88}
+                     45%,57%{transform:scale(1.25);opacity:0}}
+    @keyframes drop{0%,7%,100%{opacity:0;transform:translateY(11px) scale(.65)}
+                    1%{opacity:.9;transform:translateY(0) scale(.8)}
+                    3.5%{opacity:1;transform:translateY(-4px) scale(1)}
+                    6.9%{opacity:0;transform:translateY(7px) scale(1.22)}}
+    @keyframes ring{0%,12%,100%{opacity:0;transform:scale(.1)}
+                    1%{opacity:.74;transform:scale(.47)}
+                    11.9%{opacity:0;transform:scale(1.5)}}
+    @keyframes floatFish{0%,100%{transform:translate(0,0)}50%{transform:translate(-1.3px,-1px)}}
+    @media (prefers-reduced-motion:no-preference){
+      .jump{animation:catchFish 10s linear infinite}
+      .tail{animation:tail 5s ease-in-out infinite;transform-origin:68px 126px}
+      .eyes{animation:blink 10s infinite;transform-origin:115px 45px}
+      .head{animation:watch 10s infinite;transform-origin:104px 71px}
+      .bob{animation:bob 10s infinite}
+      .ripples{animation:ripple 5s ease-in-out infinite;transform-origin:302px 130px}
+      .splash{animation:drop 10s ease-out infinite}
+      .ring{animation:ring 10s ease-out infinite}
+      .first{animation-delay:2.87s}.second{animation-delay:4.23s}
+      .total{animation:total 10s infinite}.peak{animation:peak 10s infinite}
+      .pulse{animation:pulse 10s infinite}
+      .swim{animation:floatFish 5s ease-in-out infinite}
+      .s1{animation-delay:-1.25s}.s2{animation-delay:-2.5s}.s3{animation-delay:-3.75s}
+    }
+    </style>
+<rect width="380" height="630" fill="#0d1117"/>
+<text x="21" y="40" text-anchor="start" font-size="30" font-weight="600" class="ink" letter-spacing="-1.3499999999999999">Commit Pond</text>
+<g class="total"><text x="21" y="66" text-anchor="start" font-size="15.5" font-weight="400" class="muted" letter-spacing="-0.35">1,712 contributions in 26 weeks</text>
+</g>
+<g class="peak" opacity="0"><text x="21" y="66" text-anchor="start" font-size="15.5" font-weight="500" class="blue" letter-spacing="-0.35">Oct 18  ·  208 contributions</text>
+</g>
+<g transform="translate(82 86) scale(0.74)"><g stroke-linejoin="round" stroke-linecap="round">
+    <g fill="none" stroke-width="2.15" stroke="#f5f5f7">
+      <path d="M-11 132 H169 Q177 132 177 140 V146" stroke-width="2.65"/>
+      <path d="M166 146 Q166 142 162 142 H128"/>
+      <path d="M196 130 H276 M327 130 H371 M270 138 H282 M321 138 H338"
+            stroke="#353942" stroke-width="1.85"/>
+      <path d="M278 130 H292 M312 130 H326 M296 138 H308" stroke="#409cff" class="ripples"/>
+      <path d="M302 38 Q307 70 302 123" stroke-width="1.65"/>
+      <g class="bob">
+        <path d="M302 112 V120" stroke="#409cff" stroke-width="2.5"/>
+        <path d="M296 125 A6 6 0 1 1 308 125 L308 129 H296Z" stroke="none" fill="#409cff"/>
+      </g>
+    </g>
+    <g stroke="#f5f5f7" stroke-width="2.8" fill="#0d1117">
+      <path class="tail" d="M78 119 C59 125 27 120 31 104
+        C32 99 38 99 39 94 C41 86 33 83 26 87 C7 98 17 132 56 132 H86"/>
+      <path d="M86 64 C83 80 67 92 67 113 Q67 132 83 132 H122
+         Q134 132 133 119 L130 73 Z"/>
+      <path d="M83 102 Q97 99 97 119 Q111 119 110 128
+         Q110 132 106 132 H88" fill="none"/>
+      <path d="M109 93 L110 124 Q110 132 119 132 H126
+         C134 132 134 120 124 119 L124 99" />
+      <path d="M83 72 Q105 82 130 74" fill="none" stroke="#409cff" stroke-width="4.2"/>
+      <circle cx="116" cy="79" r="4.2" fill="#409cff" stroke="#0d1117" stroke-width="1.5"/>
+      <g class="head">
+        <path d="M68 33 L69 10 Q70 3.4 76 7 L95 20 Q107 17 119 20
+          L136 7 Q142 2.7 143 10 L145 35
+          C157 54 145 73 117 74 L98 74
+          C73 73 59 62 63 44 Q64 38 68 33Z"/>
+        <g class="eyes" fill="#f5f5f7" stroke="none">
+          <ellipse cx="98" cy="45" rx="2.55" ry="3.5"/>
+          <ellipse cx="132" cy="45" rx="2.55" ry="3.5"/>
+        </g>
+        <g fill="none" stroke-width="2.2">
+          <path d="M109 54 Q112 59 116 53 Q120 59 123 54"/>
+          <path d="M113 50 Q116 49 119 50 L116 53Z" fill="#f5f5f7"/>
+          <path d="M80 51 L57 48 M80 57 L58 60 M142 51 L155 49 M142 57 L155 60" stroke-width="2.05"/>
+        </g>
+      </g>
+      <path d="M132 109 Q208 -1 302 38" stroke-width="2.85" fill="none"/>
+      <path d="M132 109 L144 92" stroke-width="4.8" fill="none"/>
+      <path d="M123 86 C130 92 137 88 143 84
+               C153 78 160 90 150 97 Q137 108 119 101" />
+      <path d="M145 88 L149 86" stroke-width="1.8" fill="none"/>
+    </g>
+    <g clip-path="url(#above)">
+      <g class="jump" opacity="0" fill="#0d1117" stroke="#409cff" stroke-width="2.7">
+        <path d="M8 0 Q13 -5 19 -7 Q21 -8 20 -5 Q18 0 20 5 Q21 8 19 7 Q13 5 8 0Z"/>
+        <path d="M9 0 C1 -14 -12 -11 -19 -1 Q-20 0 -19 1 C-12 11 1 14 9 0Z"/>
+        <circle cx="-11" cy="-1.5" r="1.85" fill="#409cff" stroke="none"/>
+      </g>
+      <g stroke="#409cff" stroke-width="2.1" fill="none">
+       <g transform="translate(320 129)"><path class="splash first" opacity="0"
+         d="M-12 -8 l-4 -4 M-6 -13 l-1.5 -5 M10 -9 l4 -5"/></g>
+       <g transform="translate(213 129)"><path class="splash second" opacity="0"
+         d="M-12 -8 l-4 -4 M-6 -13 l-1.5 -5 M10 -9 l4 -5"/></g>
+      </g>
+    </g>
+    <g fill="none" stroke="#409cff" stroke-width="1.65">
+      <g transform="translate(320 130)"><ellipse class="ring first" rx="23" ry="4" opacity="0"/></g>
+      <g transform="translate(213 130)"><ellipse class="ring second" rx="23" ry="4" opacity="0"/></g>
+    </g></g>
+</g>
+<text x="58" y="218" text-anchor="middle" font-size="13" font-weight="500" class="muted" letter-spacing="-0.15">Jun</text>
+<text x="108" y="218" text-anchor="middle" font-size="13" font-weight="500" class="muted" letter-spacing="-0.15">Jul</text>
+<text x="208" y="218" text-anchor="middle" font-size="13" font-weight="500" class="muted" letter-spacing="-0.15">Aug</text>
+<text x="333" y="218" text-anchor="middle" font-size="13" font-weight="500" class="muted" letter-spacing="-0.15">Sep</text>
+<text x="17" y="266.42" text-anchor="start" font-size="13" font-weight="400" class="muted" letter-spacing="-0.12">Mon</text>
+<text x="17" y="310.42" text-anchor="start" font-size="13" font-weight="400" class="muted" letter-spacing="-0.12">Wed</text>
+<text x="17" y="354.42" text-anchor="start" font-size="13" font-weight="400" class="muted" letter-spacing="-0.12">Fri</text>
+<g transform="translate(58 240)" data-day="2026-06-14" data-count="0"><title>2026-06-14 · 0 contributions</title><g transform="translate(0 0) scale(0.86)"><circle r="2.6" fill="#40454e"/></g>
+</g>
+<g transform="translate(58 262)" data-day="2026-06-15" data-count="0"><title>2026-06-15 · 0 contributions</title><g transform="translate(0 0) scale(0.86)"><circle r="2.6" fill="#40454e"/></g>
+</g>
+<g transform="translate(58 284)" data-day="2026-06-16" data-count="0"><title>2026-06-16 · 0 contributions</title><g transform="translate(0 0) scale(0.86)"><circle r="2.6" fill="#40454e"/></g>
+</g>
+<g transform="translate(58 306)" data-day="2026-06-17" data-count="0"><title>2026-06-17 · 0 contributions</title><g transform="translate(0 0) scale(0.86)"><circle r="2.6" fill="#40454e"/></g>
+</g>
+<g transform="translate(58 328)" data-day="2026-06-18" data-count="0"><title>2026-06-18 · 0 contributions</title><g transform="translate(0 0) scale(0.86)"><circle r="2.6" fill="#40454e"/></g>
+</g>
+<g transform="translate(58 350)" data-day="2026-06-19" data-count="0"><title>2026-06-19 · 0 contributions</title><g transform="translate(0 0) scale(0.86)"><circle r="2.6" fill="#40454e"/></g>
+</g>
+<g transform="translate(58 372)" data-day="2026-06-20" data-count="0"><title>2026-06-20 · 0 contributions</title><g transform="translate(0 0) scale(0.86)"><circle r="2.6" fill="#40454e"/></g>
+</g>
+<g transform="translate(83 240)" data-day="2026-06-21" data-count="0"><title>2026-06-21 · 0 contributions</title><g transform="translate(0 0) scale(0.86)"><circle r="2.6" fill="#40454e"/></g>
+</g>
+<g transform="translate(83 262)" data-day="2026-06-22" data-count="0"><title>2026-06-22 · 0 contributions</title><g transform="translate(0 0) scale(0.86)"><circle r="2.6" fill="#40454e"/></g>
+</g>
+<g transform="translate(83 284)" data-day="2026-06-23" data-count="0"><title>2026-06-23 · 0 contributions</title><g transform="translate(0 0) scale(0.86)"><circle r="2.6" fill="#40454e"/></g>
+</g>
+<g transform="translate(83 306)" data-day="2026-06-24" data-count="0"><title>2026-06-24 · 0 contributions</title><g transform="translate(0 0) scale(0.86)"><circle r="2.6" fill="#40454e"/></g>
+</g>
+<g transform="translate(83 328)" data-day="2026-06-25" data-count="0"><title>2026-06-25 · 0 contributions</title><g transform="translate(0 0) scale(0.86)"><circle r="2.6" fill="#40454e"/></g>
+</g>
+<g transform="translate(83 350)" data-day="2026-06-26" data-count="0"><title>2026-06-26 · 0 contributions</title><g transform="translate(0 0) scale(0.86)"><circle r="2.6" fill="#40454e"/></g>
+</g>
+<g transform="translate(83 372)" data-day="2026-06-27" data-count="0"><title>2026-06-27 · 0 contributions</title><g transform="translate(0 0) scale(0.86)"><circle r="2.6" fill="#40454e"/></g>
+</g>
+<g transform="translate(108 240)" data-day="2026-06-28" data-count="0"><title>2026-06-28 · 0 contributions</title><g transform="translate(0 0) scale(0.86)"><circle r="2.6" fill="#40454e"/></g>
+</g>
+<g transform="translate(108 262)" data-day="2026-06-29" data-count="0"><title>2026-06-29 · 0 contributions</title><g transform="translate(0 0) scale(0.86)"><circle r="2.6" fill="#40454e"/></g>
+</g>
+<g transform="translate(108 284)" data-day="2026-06-30" data-count="0"><title>2026-06-30 · 0 contributions</title><g transform="translate(0 0) scale(0.86)"><circle r="2.6" fill="#40454e"/></g>
+</g>
+<g transform="translate(108 306)" data-day="2026-07-01" data-count="0"><title>2026-07-01 · 0 contributions</title><g transform="translate(0 0) scale(0.86)"><circle r="2.6" fill="#40454e"/></g>
+</g>
+<g transform="translate(108 328)" data-day="2026-07-02" data-count="0"><title>2026-07-02 · 0 contributions</title><g transform="translate(0 0) scale(0.86)"><circle r="2.6" fill="#40454e"/></g>
+</g>
+<g transform="translate(108 350)" data-day="2026-07-03" data-count="0"><title>2026-07-03 · 0 contributions</title><g transform="translate(0 0) scale(0.86)"><circle r="2.6" fill="#40454e"/></g>
+</g>
+<g transform="translate(108 372)" data-day="2026-07-04" data-count="0"><title>2026-07-04 · 0 contributions</title><g transform="translate(0 0) scale(0.86)"><circle r="2.6" fill="#40454e"/></g>
+</g>
+<g transform="translate(133 240)" data-day="2026-07-05" data-count="0"><title>2026-07-05 · 0 contributions</title><g transform="translate(0 0) scale(0.86)"><circle r="2.6" fill="#40454e"/></g>
+</g>
+<g transform="translate(133 262)" data-day="2026-07-06" data-count="0"><title>2026-07-06 · 0 contributions</title><g transform="translate(0 0) scale(0.86)"><circle r="2.6" fill="#40454e"/></g>
+</g>
+<g transform="translate(133 284)" data-day="2026-07-07" data-count="0"><title>2026-07-07 · 0 contributions</title><g transform="translate(0 0) scale(0.86)"><circle r="2.6" fill="#40454e"/></g>
+</g>
+<g transform="translate(133 306)" data-day="2026-07-08" data-count="7"><title>2026-07-08 · 7 contributions</title><g transform="translate(0 0) scale(0.86)"><g class="swim s1"><use href="#fish1" xlink:href="#fish1" x="0" y="0"/></g>
+</g>
+</g>
+<g transform="translate(133 328)" data-day="2026-07-09" data-count="0"><title>2026-07-09 · 0 contributions</title><g transform="translate(0 0) scale(0.86)"><circle r="2.6" fill="#40454e"/></g>
+</g>
+<g transform="translate(133 350)" data-day="2026-07-10" data-count="0"><title>2026-07-10 · 0 contributions</title><g transform="translate(0 0) scale(0.86)"><circle r="2.6" fill="#40454e"/></g>
+</g>
+<g transform="translate(133 372)" data-day="2026-07-11" data-count="5"><title>2026-07-11 · 5 contributions</title><g transform="translate(0 0) scale(0.86)"><g class="swim s0"><use href="#fish1" xlink:href="#fish1" x="0" y="0"/></g>
+</g>
+</g>
+<g transform="translate(158 240)" data-day="2026-07-12" data-count="17"><title>2026-07-12 · 17 contributions</title><g transform="translate(0 0) scale(0.86)"><g class="swim s0"><use href="#fish1" xlink:href="#fish1" x="0" y="0"/></g>
+</g>
+</g>
+<g transform="translate(158 262)" data-day="2026-07-13" data-count="32"><title>2026-07-13 · 32 contributions</title><g transform="translate(0 0) scale(0.86)"><g class="swim s1"><use href="#fish2" xlink:href="#fish2" x="0" y="0"/></g>
+</g>
+</g>
+<g transform="translate(158 284)" data-day="2026-07-14" data-count="0"><title>2026-07-14 · 0 contributions</title><g transform="translate(0 0) scale(0.86)"><circle r="2.6" fill="#40454e"/></g>
+</g>
+<g transform="translate(158 306)" data-day="2026-07-15" data-count="6"><title>2026-07-15 · 6 contributions</title><g transform="translate(0 0) scale(0.86)"><g class="swim s3"><use href="#fish1" xlink:href="#fish1" x="0" y="0"/></g>
+</g>
+</g>
+<g transform="translate(158 328)" data-day="2026-07-16" data-count="1"><title>2026-07-16 · 1 contribution</title><g transform="translate(0 0) scale(0.86)"><g class="swim s0"><use href="#fish0" xlink:href="#fish0" x="0" y="0"/></g>
+</g>
+</g>
+<g transform="translate(158 350)" data-day="2026-07-17" data-count="0"><title>2026-07-17 · 0 contributions</title><g transform="translate(0 0) scale(0.86)"><circle r="2.6" fill="#40454e"/></g>
+</g>
+<g transform="translate(158 372)" data-day="2026-07-18" data-count="0"><title>2026-07-18 · 0 contributions</title><g transform="translate(0 0) scale(0.86)"><circle r="2.6" fill="#40454e"/></g>
+</g>
+<g transform="translate(183 240)" data-day="2026-07-19" data-count="0"><title>2026-07-19 · 0 contributions</title><g transform="translate(0 0) scale(0.86)"><circle r="2.6" fill="#40454e"/></g>
+</g>
+<g transform="translate(183 262)" data-day="2026-07-20" data-count="0"><title>2026-07-20 · 0 contributions</title><g transform="translate(0 0) scale(0.86)"><circle r="2.6" fill="#40454e"/></g>
+</g>
+<g transform="translate(183 284)" data-day="2026-07-21" data-count="2"><title>2026-07-21 · 2 contributions</title><g transform="translate(0 0) scale(0.86)"><g class="swim s0"><use href="#fish0" xlink:href="#fish0" x="0" y="0"/></g>
+</g>
+</g>
+<g transform="translate(183 306)" data-day="2026-07-22" data-count="0"><title>2026-07-22 · 0 contributions</title><g transform="translate(0 0) scale(0.86)"><circle r="2.6" fill="#40454e"/></g>
+</g>
+<g transform="translate(183 328)" data-day="2026-07-23" data-count="0"><title>2026-07-23 · 0 contributions</title><g transform="translate(0 0) scale(0.86)"><circle r="2.6" fill="#40454e"/></g>
+</g>
+<g transform="translate(183 350)" data-day="2026-07-24" data-count="0"><title>2026-07-24 · 0 contributions</title><g transform="translate(0 0) scale(0.86)"><circle r="2.6" fill="#40454e"/></g>
+</g>
+<g transform="translate(183 372)" data-day="2026-07-25" data-count="1"><title>2026-07-25 · 1 contribution</title><g transform="translate(0 0) scale(0.86)"><g class="swim s0"><use href="#fish0" xlink:href="#fish0" x="0" y="0"/></g>
+</g>
+</g>
+<g transform="translate(208 240)" data-day="2026-07-26" data-count="1"><title>2026-07-26 · 1 contribution</title><g transform="translate(0 0) scale(0.86)"><g class="swim s0"><use href="#fish0" xlink:href="#fish0" x="0" y="0"/></g>
+</g>
+</g>
+<g transform="translate(208 262)" data-day="2026-07-27" data-count="0"><title>2026-07-27 · 0 contributions</title><g transform="translate(0 0) scale(0.86)"><circle r="2.6" fill="#40454e"/></g>
+</g>
+<g transform="translate(208 284)" data-day="2026-07-28" data-count="0"><title>2026-07-28 · 0 contributions</title><g transform="translate(0 0) scale(0.86)"><circle r="2.6" fill="#40454e"/></g>
+</g>
+<g transform="translate(208 306)" data-day="2026-07-29" data-count="0"><title>2026-07-29 · 0 contributions</title><g transform="translate(0 0) scale(0.86)"><circle r="2.6" fill="#40454e"/></g>
+</g>
+<g transform="translate(208 328)" data-day="2026-07-30" data-count="0"><title>2026-07-30 · 0 contributions</title><g transform="translate(0 0) scale(0.86)"><circle r="2.6" fill="#40454e"/></g>
+</g>
+<g transform="translate(208 350)" data-day="2026-07-31" data-count="0"><title>2026-07-31 · 0 contributions</title><g transform="translate(0 0) scale(0.86)"><circle r="2.6" fill="#40454e"/></g>
+</g>
+<g transform="translate(208 372)" data-day="2026-08-01" data-count="0"><title>2026-08-01 · 0 contributions</title><g transform="translate(0 0) scale(0.86)"><circle r="2.6" fill="#40454e"/></g>
+</g>
+<g transform="translate(233 240)" data-day="2026-08-02" data-count="0"><title>2026-08-02 · 0 contributions</title><g transform="translate(0 0) scale(0.86)"><circle r="2.6" fill="#40454e"/></g>
+</g>
+<g transform="translate(233 262)" data-day="2026-08-03" data-count="0"><title>2026-08-03 · 0 contributions</title><g transform="translate(0 0) scale(0.86)"><circle r="2.6" fill="#40454e"/></g>
+</g>
+<g transform="translate(233 284)" data-day="2026-08-04" data-count="0"><title>2026-08-04 · 0 contributions</title><g transform="translate(0 0) scale(0.86)"><circle r="2.6" fill="#40454e"/></g>
+</g>
+<g transform="translate(233 306)" data-day="2026-08-05" data-count="0"><title>2026-08-05 · 0 contributions</title><g transform="translate(0 0) scale(0.86)"><circle r="2.6" fill="#40454e"/></g>
+</g>
+<g transform="translate(233 328)" data-day="2026-08-06" data-count="0"><title>2026-08-06 · 0 contributions</title><g transform="translate(0 0) scale(0.86)"><circle r="2.6" fill="#40454e"/></g>
+</g>
+<g transform="translate(233 350)" data-day="2026-08-07" data-count="0"><title>2026-08-07 · 0 contributions</title><g transform="translate(0 0) scale(0.86)"><circle r="2.6" fill="#40454e"/></g>
+</g>
+<g transform="translate(233 372)" data-day="2026-08-08" data-count="0"><title>2026-08-08 · 0 contributions</title><g transform="translate(0 0) scale(0.86)"><circle r="2.6" fill="#40454e"/></g>
+</g>
+<g transform="translate(258 240)" data-day="2026-08-09" data-count="0"><title>2026-08-09 · 0 contributions</title><g transform="translate(0 0) scale(0.86)"><circle r="2.6" fill="#40454e"/></g>
+</g>
+<g transform="translate(258 262)" data-day="2026-08-10" data-count="0"><title>2026-08-10 · 0 contributions</title><g transform="translate(0 0) scale(0.86)"><circle r="2.6" fill="#40454e"/></g>
+</g>
+<g transform="translate(258 284)" data-day="2026-08-11" data-count="0"><title>2026-08-11 · 0 contributions</title><g transform="translate(0 0) scale(0.86)"><circle r="2.6" fill="#40454e"/></g>
+</g>
+<g transform="translate(258 306)" data-day="2026-08-12" data-count="0"><title>2026-08-12 · 0 contributions</title><g transform="translate(0 0) scale(0.86)"><circle r="2.6" fill="#40454e"/></g>
+</g>
+<g transform="translate(258 328)" data-day="2026-08-13" data-count="0"><title>2026-08-13 · 0 contributions</title><g transform="translate(0 0) scale(0.86)"><circle r="2.6" fill="#40454e"/></g>
+</g>
+<g transform="translate(258 350)" data-day="2026-08-14" data-count="0"><title>2026-08-14 · 0 contributions</title><g transform="translate(0 0) scale(0.86)"><circle r="2.6" fill="#40454e"/></g>
+</g>
+<g transform="translate(258 372)" data-day="2026-08-15" data-count="0"><title>2026-08-15 · 0 contributions</title><g transform="translate(0 0) scale(0.86)"><circle r="2.6" fill="#40454e"/></g>
+</g>
+<g transform="translate(283 240)" data-day="2026-08-16" data-count="0"><title>2026-08-16 · 0 contributions</title><g transform="translate(0 0) scale(0.86)"><circle r="2.6" fill="#40454e"/></g>
+</g>
+<g transform="translate(283 262)" data-day="2026-08-17" data-count="0"><title>2026-08-17 · 0 contributions</title><g transform="translate(0 0) scale(0.86)"><circle r="2.6" fill="#40454e"/></g>
+</g>
+<g transform="translate(283 284)" data-day="2026-08-18" data-count="1"><title>2026-08-18 · 1 contribution</title><g transform="translate(0 0) scale(0.86)"><g class="swim s0"><use href="#fish0" xlink:href="#fish0" x="0" y="0"/></g>
+</g>
+</g>
+<g transform="translate(283 306)" data-day="2026-08-19" data-count="0"><title>2026-08-19 · 0 contributions</title><g transform="translate(0 0) scale(0.86)"><circle r="2.6" fill="#40454e"/></g>
+</g>
+<g transform="translate(283 328)" data-day="2026-08-20" data-count="0"><title>2026-08-20 · 0 contributions</title><g transform="translate(0 0) scale(0.86)"><circle r="2.6" fill="#40454e"/></g>
+</g>
+<g transform="translate(283 350)" data-day="2026-08-21" data-count="0"><title>2026-08-21 · 0 contributions</title><g transform="translate(0 0) scale(0.86)"><circle r="2.6" fill="#40454e"/></g>
+</g>
+<g transform="translate(283 372)" data-day="2026-08-22" data-count="0"><title>2026-08-22 · 0 contributions</title><g transform="translate(0 0) scale(0.86)"><circle r="2.6" fill="#40454e"/></g>
+</g>
+<g transform="translate(308 240)" data-day="2026-08-23" data-count="0"><title>2026-08-23 · 0 contributions</title><g transform="translate(0 0) scale(0.86)"><circle r="2.6" fill="#40454e"/></g>
+</g>
+<g transform="translate(308 262)" data-day="2026-08-24" data-count="0"><title>2026-08-24 · 0 contributions</title><g transform="translate(0 0) scale(0.86)"><circle r="2.6" fill="#40454e"/></g>
+</g>
+<g transform="translate(308 284)" data-day="2026-08-25" data-count="0"><title>2026-08-25 · 0 contributions</title><g transform="translate(0 0) scale(0.86)"><circle r="2.6" fill="#40454e"/></g>
+</g>
+<g transform="translate(308 306)" data-day="2026-08-26" data-count="0"><title>2026-08-26 · 0 contributions</title><g transform="translate(0 0) scale(0.86)"><circle r="2.6" fill="#40454e"/></g>
+</g>
+<g transform="translate(308 328)" data-day="2026-08-27" data-count="1"><title>2026-08-27 · 1 contribution</title><g transform="translate(0 0) scale(0.86)"><g class="swim s0"><use href="#fish0" xlink:href="#fish0" x="0" y="0"/></g>
+</g>
+</g>
+<g transform="translate(308 350)" data-day="2026-08-28" data-count="0"><title>2026-08-28 · 0 contributions</title><g transform="translate(0 0) scale(0.86)"><circle r="2.6" fill="#40454e"/></g>
+</g>
+<g transform="translate(308 372)" data-day="2026-08-29" data-count="0"><title>2026-08-29 · 0 contributions</title><g transform="translate(0 0) scale(0.86)"><circle r="2.6" fill="#40454e"/></g>
+</g>
+<g transform="translate(333 240)" data-day="2026-08-30" data-count="1"><title>2026-08-30 · 1 contribution</title><g transform="translate(0 0) scale(0.86)"><g class="swim s2"><use href="#fish0" xlink:href="#fish0" x="0" y="0"/></g>
+</g>
+</g>
+<g transform="translate(333 262)" data-day="2026-08-31" data-count="0"><title>2026-08-31 · 0 contributions</title><g transform="translate(0 0) scale(0.86)"><circle r="2.6" fill="#40454e"/></g>
+</g>
+<g transform="translate(333 284)" data-day="2026-09-01" data-count="0"><title>2026-09-01 · 0 contributions</title><g transform="translate(0 0) scale(0.86)"><circle r="2.6" fill="#40454e"/></g>
+</g>
+<g transform="translate(333 306)" data-day="2026-09-02" data-count="0"><title>2026-09-02 · 0 contributions</title><g transform="translate(0 0) scale(0.86)"><circle r="2.6" fill="#40454e"/></g>
+</g>
+<g transform="translate(333 328)" data-day="2026-09-03" data-count="0"><title>2026-09-03 · 0 contributions</title><g transform="translate(0 0) scale(0.86)"><circle r="2.6" fill="#40454e"/></g>
+</g>
+<g transform="translate(333 350)" data-day="2026-09-04" data-count="0"><title>2026-09-04 · 0 contributions</title><g transform="translate(0 0) scale(0.86)"><circle r="2.6" fill="#40454e"/></g>
+</g>
+<g transform="translate(333 372)" data-day="2026-09-05" data-count="0"><title>2026-09-05 · 0 contributions</title><g transform="translate(0 0) scale(0.86)"><circle r="2.6" fill="#40454e"/></g>
+</g>
+<g transform="translate(358 240)" data-day="2026-09-06" data-count="0"><title>2026-09-06 · 0 contributions</title><g transform="translate(0 0) scale(0.86)"><circle r="2.6" fill="#40454e"/></g>
+</g>
+<g transform="translate(358 262)" data-day="2026-09-07" data-count="0"><title>2026-09-07 · 0 contributions</title><g transform="translate(0 0) scale(0.86)"><circle r="2.6" fill="#40454e"/></g>
+</g>
+<g transform="translate(358 284)" data-day="2026-09-08" data-count="0"><title>2026-09-08 · 0 contributions</title><g transform="translate(0 0) scale(0.86)"><circle r="2.6" fill="#40454e"/></g>
+</g>
+<g transform="translate(358 306)" data-day="2026-09-09" data-count="1"><title>2026-09-09 · 1 contribution</title><g transform="translate(0 0) scale(0.86)"><g class="swim s3"><use href="#fish0" xlink:href="#fish0" x="0" y="0"/></g>
+</g>
+</g>
+<g transform="translate(358 328)" data-day="2026-09-10" data-count="0"><title>2026-09-10 · 0 contributions</title><g transform="translate(0 0) scale(0.86)"><circle r="2.6" fill="#40454e"/></g>
+</g>
+<g transform="translate(358 350)" data-day="2026-09-11" data-count="0"><title>2026-09-11 · 0 contributions</title><g transform="translate(0 0) scale(0.86)"><circle r="2.6" fill="#40454e"/></g>
+</g>
+<g transform="translate(358 372)" data-day="2026-09-12" data-count="0"><title>2026-09-12 · 0 contributions</title><g transform="translate(0 0) scale(0.86)"><circle r="2.6" fill="#40454e"/></g>
+</g>
+<text x="58" y="408" text-anchor="middle" font-size="13" font-weight="500" class="muted" letter-spacing="-0.15">Sep</text>
+<text x="108" y="408" text-anchor="middle" font-size="13" font-weight="500" class="muted" letter-spacing="-0.15">Oct</text>
+<text x="233" y="408" text-anchor="middle" font-size="13" font-weight="500" class="muted" letter-spacing="-0.15">Nov</text>
+<text x="333" y="408" text-anchor="middle" font-size="13" font-weight="500" class="muted" letter-spacing="-0.15">Dec</text>
+<text x="17" y="456.42" text-anchor="start" font-size="13" font-weight="400" class="muted" letter-spacing="-0.12">Mon</text>
+<text x="17" y="500.42" text-anchor="start" font-size="13" font-weight="400" class="muted" letter-spacing="-0.12">Wed</text>
+<text x="17" y="544.42" text-anchor="start" font-size="13" font-weight="400" class="muted" letter-spacing="-0.12">Fri</text>
+<g transform="translate(58 430)" data-day="2026-09-13" data-count="0"><title>2026-09-13 · 0 contributions</title><g transform="translate(0 0) scale(0.86)"><circle r="2.6" fill="#40454e"/></g>
+</g>
+<g transform="translate(58 452)" data-day="2026-09-14" data-count="0"><title>2026-09-14 · 0 contributions</title><g transform="translate(0 0) scale(0.86)"><circle r="2.6" fill="#40454e"/></g>
+</g>
+<g transform="translate(58 474)" data-day="2026-09-15" data-count="1"><title>2026-09-15 · 1 contribution</title><g transform="translate(0 0) scale(0.86)"><g class="swim s2"><use href="#fish0" xlink:href="#fish0" x="0" y="0"/></g>
+</g>
+</g>
+<g transform="translate(58 496)" data-day="2026-09-16" data-count="0"><title>2026-09-16 · 0 contributions</title><g transform="translate(0 0) scale(0.86)"><circle r="2.6" fill="#40454e"/></g>
+</g>
+<g transform="translate(58 518)" data-day="2026-09-17" data-count="3"><title>2026-09-17 · 3 contributions</title><g transform="translate(0 0) scale(0.86)"><g class="swim s0"><use href="#fish0" xlink:href="#fish0" x="0" y="0"/></g>
+</g>
+</g>
+<g transform="translate(58 540)" data-day="2026-09-18" data-count="0"><title>2026-09-18 · 0 contributions</title><g transform="translate(0 0) scale(0.86)"><circle r="2.6" fill="#40454e"/></g>
+</g>
+<g transform="translate(58 562)" data-day="2026-09-19" data-count="7"><title>2026-09-19 · 7 contributions</title><g transform="translate(0 0) scale(0.86)"><g class="swim s2"><use href="#fish1" xlink:href="#fish1" x="0" y="0"/></g>
+</g>
+</g>
+<g transform="translate(83 430)" data-day="2026-09-20" data-count="6"><title>2026-09-20 · 6 contributions</title><g transform="translate(0 0) scale(0.86)"><g class="swim s2"><use href="#fish1" xlink:href="#fish1" x="0" y="0"/></g>
+</g>
+</g>
+<g transform="translate(83 452)" data-day="2026-09-21" data-count="0"><title>2026-09-21 · 0 contributions</title><g transform="translate(0 0) scale(0.86)"><circle r="2.6" fill="#40454e"/></g>
+</g>
+<g transform="translate(83 474)" data-day="2026-09-22" data-count="2"><title>2026-09-22 · 2 contributions</title><g transform="translate(0 0) scale(0.86)"><g class="swim s0"><use href="#fish0" xlink:href="#fish0" x="0" y="0"/></g>
+</g>
+</g>
+<g transform="translate(83 496)" data-day="2026-09-23" data-count="1"><title>2026-09-23 · 1 contribution</title><g transform="translate(0 0) scale(0.86)"><g class="swim s1"><use href="#fish0" xlink:href="#fish0" x="0" y="0"/></g>
+</g>
+</g>
+<g transform="translate(83 518)" data-day="2026-09-24" data-count="0"><title>2026-09-24 · 0 contributions</title><g transform="translate(0 0) scale(0.86)"><circle r="2.6" fill="#40454e"/></g>
+</g>
+<g transform="translate(83 540)" data-day="2026-09-25" data-count="0"><title>2026-09-25 · 0 contributions</title><g transform="translate(0 0) scale(0.86)"><circle r="2.6" fill="#40454e"/></g>
+</g>
+<g transform="translate(83 562)" data-day="2026-09-26" data-count="1"><title>2026-09-26 · 1 contribution</title><g transform="translate(0 0) scale(0.86)"><g class="swim s0"><use href="#fish0" xlink:href="#fish0" x="0" y="0"/></g>
+</g>
+</g>
+<g transform="translate(108 430)" data-day="2026-09-27" data-count="1"><title>2026-09-27 · 1 contribution</title><g transform="translate(0 0) scale(0.86)"><g class="swim s0"><use href="#fish0" xlink:href="#fish0" x="0" y="0"/></g>
+</g>
+</g>
+<g transform="translate(108 452)" data-day="2026-09-28" data-count="0"><title>2026-09-28 · 0 contributions</title><g transform="translate(0 0) scale(0.86)"><circle r="2.6" fill="#40454e"/></g>
+</g>
+<g transform="translate(108 474)" data-day="2026-09-29" data-count="0"><title>2026-09-29 · 0 contributions</title><g transform="translate(0 0) scale(0.86)"><circle r="2.6" fill="#40454e"/></g>
+</g>
+<g transform="translate(108 496)" data-day="2026-09-30" data-count="4"><title>2026-09-30 · 4 contributions</title><g transform="translate(0 0) scale(0.86)"><g class="swim s3"><use href="#fish0" xlink:href="#fish0" x="0" y="0"/></g>
+</g>
+</g>
+<g transform="translate(108 518)" data-day="2026-10-01" data-count="14"><title>2026-10-01 · 14 contributions</title><g transform="translate(0 0) scale(0.86)"><g class="swim s0"><use href="#fish1" xlink:href="#fish1" x="0" y="0"/></g>
+</g>
+</g>
+<g transform="translate(108 540)" data-day="2026-10-02" data-count="24"><title>2026-10-02 · 24 contributions</title><g transform="translate(0 0) scale(0.86)"><g class="swim s1"><use href="#fish2" xlink:href="#fish2" x="0" y="0"/></g>
+</g>
+</g>
+<g transform="translate(108 562)" data-day="2026-10-03" data-count="54"><title>2026-10-03 · 54 contributions</title><g transform="translate(0 0) scale(0.86)"><g class="swim s2"><use href="#fish3" xlink:href="#fish3" x="0" y="0"/></g>
+</g>
+</g>
+<g transform="translate(133 430)" data-day="2026-10-04" data-count="22"><title>2026-10-04 · 22 contributions</title><g transform="translate(0 0) scale(0.86)"><g class="swim s2"><use href="#fish2" xlink:href="#fish2" x="0" y="0"/></g>
+</g>
+</g>
+<g transform="translate(133 452)" data-day="2026-10-05" data-count="26"><title>2026-10-05 · 26 contributions</title><g transform="translate(0 0) scale(0.86)"><g class="swim s3"><use href="#fish2" xlink:href="#fish2" x="0" y="0"/></g>
+</g>
+</g>
+<g transform="translate(133 474)" data-day="2026-10-06" data-count="6"><title>2026-10-06 · 6 contributions</title><g transform="translate(0 0) scale(0.86)"><g class="swim s0"><use href="#fish1" xlink:href="#fish1" x="0" y="0"/></g>
+</g>
+</g>
+<g transform="translate(133 496)" data-day="2026-10-07" data-count="55"><title>2026-10-07 · 55 contributions</title><g transform="translate(0 0) scale(0.86)"><g class="swim s1"><use href="#fish3" xlink:href="#fish3" x="0" y="0"/></g>
+</g>
+</g>
+<g transform="translate(133 518)" data-day="2026-10-08" data-count="25"><title>2026-10-08 · 25 contributions</title><g transform="translate(0 0) scale(0.86)"><g class="swim s2"><use href="#fish2" xlink:href="#fish2" x="0" y="0"/></g>
+</g>
+</g>
+<g transform="translate(133 540)" data-day="2026-10-09" data-count="42"><title>2026-10-09 · 42 contributions</title><g transform="translate(0 0) scale(0.86)"><g class="swim s3"><use href="#fish2" xlink:href="#fish2" x="0" y="0"/></g>
+</g>
+</g>
+<g transform="translate(133 562)" data-day="2026-10-10" data-count="92"><title>2026-10-10 · 92 contributions</title><g transform="translate(0 0) scale(0.86)"><g class="swim s0"><use href="#fish3" xlink:href="#fish3" x="0" y="0"/></g>
+</g>
+</g>
+<g transform="translate(158 430)" data-day="2026-10-11" data-count="68"><title>2026-10-11 · 68 contributions</title><g transform="translate(0 0) scale(0.86)"><g class="swim s0"><use href="#fish3" xlink:href="#fish3" x="0" y="0"/></g>
+</g>
+</g>
+<g transform="translate(158 452)" data-day="2026-10-12" data-count="26"><title>2026-10-12 · 26 contributions</title><g transform="translate(0 0) scale(0.86)"><g class="swim s1"><use href="#fish2" xlink:href="#fish2" x="0" y="0"/></g>
+</g>
+</g>
+<g transform="translate(158 474)" data-day="2026-10-13" data-count="10"><title>2026-10-13 · 10 contributions</title><g transform="translate(0 0) scale(0.86)"><g class="swim s2"><use href="#fish1" xlink:href="#fish1" x="0" y="0"/></g>
+</g>
+</g>
+<g transform="translate(158 496)" data-day="2026-10-14" data-count="34"><title>2026-10-14 · 34 contributions</title><g transform="translate(0 0) scale(0.86)"><g class="swim s3"><use href="#fish2" xlink:href="#fish2" x="0" y="0"/></g>
+</g>
+</g>
+<g transform="translate(158 518)" data-day="2026-10-15" data-count="0"><title>2026-10-15 · 0 contributions</title><g transform="translate(0 0) scale(0.86)"><circle r="2.6" fill="#40454e"/></g>
+</g>
+<g transform="translate(158 540)" data-day="2026-10-16" data-count="79"><title>2026-10-16 · 79 contributions</title><g transform="translate(0 0) scale(0.86)"><g class="swim s1"><use href="#fish3" xlink:href="#fish3" x="0" y="0"/></g>
+</g>
+</g>
+<g transform="translate(158 562)" data-day="2026-10-17" data-count="96"><title>2026-10-17 · 96 contributions</title><g transform="translate(0 0) scale(0.86)"><g class="swim s2"><use href="#fish3" xlink:href="#fish3" x="0" y="0"/></g>
+</g>
+</g>
+<g transform="translate(183 430)" data-day="2026-10-18" data-count="208"><title>2026-10-18 · 208 contributions</title><g transform="translate(0 0) scale(0.86)"><g class="swim s2"><use href="#fish3" xlink:href="#fish3" x="0" y="0"/></g>
+<ellipse rx="13" ry="10" class="pulse" fill="none" stroke="#409cff" stroke-width="1.4" opacity="0"/></g>
+</g>
+<g transform="translate(183 452)" data-day="2026-10-19" data-count="163"><title>2026-10-19 · 163 contributions</title><g transform="translate(0 0) scale(0.86)"><g class="swim s3"><use href="#fish3" xlink:href="#fish3" x="0" y="0"/></g>
+</g>
+</g>
+<g transform="translate(183 474)" data-day="2026-10-20" data-count="51"><title>2026-10-20 · 51 contributions</title><g transform="translate(0 0) scale(0.86)"><g class="swim s0"><use href="#fish3" xlink:href="#fish3" x="0" y="0"/></g>
+</g>
+</g>
+<g transform="translate(183 496)" data-day="2026-10-21" data-count="55"><title>2026-10-21 · 55 contributions</title><g transform="translate(0 0) scale(0.86)"><g class="swim s1"><use href="#fish3" xlink:href="#fish3" x="0" y="0"/></g>
+</g>
+</g>
+<g transform="translate(183 518)" data-day="2026-10-22" data-count="15"><title>2026-10-22 · 15 contributions</title><g transform="translate(0 0) scale(0.86)"><g class="swim s2"><use href="#fish1" xlink:href="#fish1" x="0" y="0"/></g>
+</g>
+</g>
+<g transform="translate(183 540)" data-day="2026-10-23" data-count="14"><title>2026-10-23 · 14 contributions</title><g transform="translate(0 0) scale(0.86)"><g class="swim s3"><use href="#fish1" xlink:href="#fish1" x="0" y="0"/></g>
+</g>
+</g>
+<g transform="translate(183 562)" data-day="2026-10-24" data-count="51"><title>2026-10-24 · 51 contributions</title><g transform="translate(0 0) scale(0.86)"><g class="swim s0"><use href="#fish3" xlink:href="#fish3" x="0" y="0"/></g>
+</g>
+</g>
+<g transform="translate(208 430)" data-day="2026-10-25" data-count="45"><title>2026-10-25 · 45 contributions</title><g transform="translate(0 0) scale(0.86)"><g class="swim s0"><use href="#fish2" xlink:href="#fish2" x="0" y="0"/></g>
+</g>
+</g>
+<g transform="translate(208 452)" data-day="2026-10-26" data-count="38"><title>2026-10-26 · 38 contributions</title><g transform="translate(0 0) scale(0.86)"><g class="swim s1"><use href="#fish2" xlink:href="#fish2" x="0" y="0"/></g>
+</g>
+</g>
+<g transform="translate(208 474)" data-day="2026-10-27" data-count="11"><title>2026-10-27 · 11 contributions</title><g transform="translate(0 0) scale(0.86)"><g class="swim s2"><use href="#fish1" xlink:href="#fish1" x="0" y="0"/></g>
+</g>
+</g>
+<g transform="translate(208 496)" data-day="2026-10-28" data-count="0"><title>2026-10-28 · 0 contributions</title><g transform="translate(0 0) scale(0.86)"><circle r="2.6" fill="#40454e"/></g>
+</g>
+<g transform="translate(208 518)" data-day="2026-10-29" data-count="0"><title>2026-10-29 · 0 contributions</title><g transform="translate(0 0) scale(0.86)"><circle r="2.6" fill="#40454e"/></g>
+</g>
+<g transform="translate(208 540)" data-day="2026-10-30" data-count="6"><title>2026-10-30 · 6 contributions</title><g transform="translate(0 0) scale(0.86)"><g class="swim s1"><use href="#fish1" xlink:href="#fish1" x="0" y="0"/></g>
+</g>
+</g>
+<g transform="translate(208 562)" data-day="2026-10-31" data-count="9"><title>2026-10-31 · 9 contributions</title><g transform="translate(0 0) scale(0.86)"><g class="swim s2"><use href="#fish1" xlink:href="#fish1" x="0" y="0"/></g>
+</g>
+</g>
+<g transform="translate(233 430)" data-day="2026-11-01" data-count="6"><title>2026-11-01 · 6 contributions</title><g transform="translate(0 0) scale(0.86)"><g class="swim s2"><use href="#fish1" xlink:href="#fish1" x="0" y="0"/></g>
+</g>
+</g>
+<g transform="translate(233 452)" data-day="2026-11-02" data-count="45"><title>2026-11-02 · 45 contributions</title><g transform="translate(0 0) scale(0.86)"><g class="swim s3"><use href="#fish2" xlink:href="#fish2" x="0" y="0"/></g>
+</g>
+</g>
+<g transform="translate(233 474)" data-day="2026-11-03" data-count="77"><title>2026-11-03 · 77 contributions</title><g transform="translate(0 0) scale(0.86)"><g class="swim s0"><use href="#fish3" xlink:href="#fish3" x="0" y="0"/></g>
+</g>
+</g>
+<g transform="translate(233 496)" data-day="2026-11-04" data-count="39"><title>2026-11-04 · 39 contributions</title><g transform="translate(0 0) scale(0.86)"><g class="swim s1"><use href="#fish2" xlink:href="#fish2" x="0" y="0"/></g>
+</g>
+</g>
+<g transform="translate(233 518)" data-day="2026-11-05" data-count="1"><title>2026-11-05 · 1 contribution</title><g transform="translate(0 0) scale(0.86)"><g class="swim s2"><use href="#fish0" xlink:href="#fish0" x="0" y="0"/></g>
+</g>
+</g>
+<g transform="translate(233 540)" data-day="2026-11-06" data-count="4"><title>2026-11-06 · 4 contributions</title><g transform="translate(0 0) scale(0.86)"><g class="swim s3"><use href="#fish0" xlink:href="#fish0" x="0" y="0"/></g>
+</g>
+</g>
+<g transform="translate(233 562)" data-day="2026-11-07" data-count="8"><title>2026-11-07 · 8 contributions</title><g transform="translate(0 0) scale(0.86)"><g class="swim s0"><use href="#fish1" xlink:href="#fish1" x="0" y="0"/></g>
+</g>
+</g>
+<g transform="translate(258 430)" data-day="2026-11-08" data-count="5"><title>2026-11-08 · 5 contributions</title><g transform="translate(0 0) scale(0.86)"><g class="swim s0"><use href="#fish1" xlink:href="#fish1" x="0" y="0"/></g>
+</g>
+</g>
+<g transform="translate(258 452)" data-day="2026-11-09" data-count="7"><title>2026-11-09 · 7 contributions</title><g transform="translate(0 0) scale(0.86)"><g class="swim s1"><use href="#fish1" xlink:href="#fish1" x="0" y="0"/></g>
+</g>
+</g>
+<g transform="translate(258 474)" data-day="2026-11-10" data-count="2"><title>2026-11-10 · 2 contributions</title><g transform="translate(0 0) scale(0.86)"><g class="swim s2"><use href="#fish0" xlink:href="#fish0" x="0" y="0"/></g>
+</g>
+</g>
+<g transform="translate(258 496)" data-day="2026-11-11" data-count="2"><title>2026-11-11 · 2 contributions</title><g transform="translate(0 0) scale(0.86)"><g class="swim s3"><use href="#fish0" xlink:href="#fish0" x="0" y="0"/></g>
+</g>
+</g>
+<g transform="translate(258 518)" data-day="2026-11-12" data-count="10"><title>2026-11-12 · 10 contributions</title><g transform="translate(0 0) scale(0.86)"><g class="swim s0"><use href="#fish1" xlink:href="#fish1" x="0" y="0"/></g>
+</g>
+</g>
+<g transform="translate(258 540)" data-day="2026-11-13" data-count="4"><title>2026-11-13 · 4 contributions</title><g transform="translate(0 0) scale(0.86)"><g class="swim s1"><use href="#fish0" xlink:href="#fish0" x="0" y="0"/></g>
+</g>
+</g>
+<g transform="translate(258 562)" data-day="2026-11-14" data-count="4"><title>2026-11-14 · 4 contributions</title><g transform="translate(0 0) scale(0.86)"><g class="swim s2"><use href="#fish0" xlink:href="#fish0" x="0" y="0"/></g>
+</g>
+</g>
+<g transform="translate(283 430)" data-day="2026-11-15" data-count="2"><title>2026-11-15 · 2 contributions</title><g transform="translate(0 0) scale(0.86)"><g class="swim s2"><use href="#fish0" xlink:href="#fish0" x="0" y="0"/></g>
+</g>
+</g>
+<g transform="translate(283 452)" data-day="2026-11-16" data-count="1"><title>2026-11-16 · 1 contribution</title><g transform="translate(0 0) scale(0.86)"><g class="swim s3"><use href="#fish0" xlink:href="#fish0" x="0" y="0"/></g>
+</g>
+</g>
+<g transform="translate(283 474)" data-day="2026-11-17" data-count="0"><title>2026-11-17 · 0 contributions</title><g transform="translate(0 0) scale(0.86)"><circle r="2.6" fill="#40454e"/></g>
+</g>
+<g transform="translate(283 496)" data-day="2026-11-18" data-count="4"><title>2026-11-18 · 4 contributions</title><g transform="translate(0 0) scale(0.86)"><g class="swim s1"><use href="#fish0" xlink:href="#fish0" x="0" y="0"/></g>
+</g>
+</g>
+<g transform="translate(283 518)" data-day="2026-11-19" data-count="0"><title>2026-11-19 · 0 contributions</title><g transform="translate(0 0) scale(0.86)"><circle r="2.6" fill="#40454e"/></g>
+</g>
+<g transform="translate(283 540)" data-day="2026-11-20" data-count="2"><title>2026-11-20 · 2 contributions</title><g transform="translate(0 0) scale(0.86)"><g class="swim s3"><use href="#fish0" xlink:href="#fish0" x="0" y="0"/></g>
+</g>
+</g>
+<g transform="translate(283 562)" data-day="2026-11-21" data-count="2"><title>2026-11-21 · 2 contributions</title><g transform="translate(0 0) scale(0.86)"><g class="swim s0"><use href="#fish0" xlink:href="#fish0" x="0" y="0"/></g>
+</g>
+</g>
+<g transform="translate(308 430)" data-day="2026-11-22" data-count="8"><title>2026-11-22 · 8 contributions</title><g transform="translate(0 0) scale(0.86)"><g class="swim s0"><use href="#fish1" xlink:href="#fish1" x="0" y="0"/></g>
+</g>
+</g>
+<g transform="translate(308 452)" data-day="2026-11-23" data-count="2"><title>2026-11-23 · 2 contributions</title><g transform="translate(0 0) scale(0.86)"><g class="swim s1"><use href="#fish0" xlink:href="#fish0" x="0" y="0"/></g>
+</g>
+</g>
+<g transform="translate(308 474)" data-day="2026-11-24" data-count="8"><title>2026-11-24 · 8 contributions</title><g transform="translate(0 0) scale(0.86)"><g class="swim s2"><use href="#fish1" xlink:href="#fish1" x="0" y="0"/></g>
+</g>
+</g>
+<g transform="translate(308 496)" data-day="2026-11-25" data-count="3"><title>2026-11-25 · 3 contributions</title><g transform="translate(0 0) scale(0.86)"><g class="swim s3"><use href="#fish0" xlink:href="#fish0" x="0" y="0"/></g>
+</g>
+</g>
+<g transform="translate(308 518)" data-day="2026-11-26" data-count="0"><title>2026-11-26 · 0 contributions</title><g transform="translate(0 0) scale(0.86)"><circle r="2.6" fill="#40454e"/></g>
+</g>
+<g transform="translate(308 540)" data-day="2026-11-27" data-count="0"><title>2026-11-27 · 0 contributions</title><g transform="translate(0 0) scale(0.86)"><circle r="2.6" fill="#40454e"/></g>
+</g>
+<g transform="translate(308 562)" data-day="2026-11-28" data-count="2"><title>2026-11-28 · 2 contributions</title><g transform="translate(0 0) scale(0.86)"><g class="swim s2"><use href="#fish0" xlink:href="#fish0" x="0" y="0"/></g>
+</g>
+</g>
+<g transform="translate(333 430)" data-day="2026-11-29" data-count="1"><title>2026-11-29 · 1 contribution</title><g transform="translate(0 0) scale(0.86)"><g class="swim s2"><use href="#fish0" xlink:href="#fish0" x="0" y="0"/></g>
+</g>
+</g>
+<g transform="translate(333 452)" data-day="2026-11-30" data-count="5"><title>2026-11-30 · 5 contributions</title><g transform="translate(0 0) scale(0.86)"><g class="swim s3"><use href="#fish1" xlink:href="#fish1" x="0" y="0"/></g>
+</g>
+</g>
+<g transform="translate(333 474)" data-day="2026-12-01" data-count="1"><title>2026-12-01 · 1 contribution</title><g transform="translate(0 0) scale(0.86)"><g class="swim s0"><use href="#fish0" xlink:href="#fish0" x="0" y="0"/></g>
+</g>
+</g>
+<g transform="translate(333 496)" data-day="2026-12-02" data-count="0"><title>2026-12-02 · 0 contributions</title><g transform="translate(0 0) scale(0.86)"><circle r="2.6" fill="#40454e"/></g>
+</g>
+<g transform="translate(333 518)" data-day="2026-12-03" data-count="0"><title>2026-12-03 · 0 contributions</title><g transform="translate(0 0) scale(0.86)"><circle r="2.6" fill="#40454e"/></g>
+</g>
+<g transform="translate(333 540)" data-day="2026-12-04" data-count="1"><title>2026-12-04 · 1 contribution</title><g transform="translate(0 0) scale(0.86)"><g class="swim s3"><use href="#fish0" xlink:href="#fish0" x="0" y="0"/></g>
+</g>
+</g>
+<g transform="translate(333 562)" data-day="2026-12-05" data-count="0"><title>2026-12-05 · 0 contributions</title><g transform="translate(0 0) scale(0.86)"><circle r="2.6" fill="#40454e"/></g>
+</g>
+<g transform="translate(358 430)" data-day="2026-12-06" data-count="1"><title>2026-12-06 · 1 contribution</title><g transform="translate(0 0) scale(0.86)"><g class="swim s0"><use href="#fish0" xlink:href="#fish0" x="0" y="0"/></g>
+</g>
+</g>
+<g transform="translate(358 452)" data-day="2026-12-07" data-count="3"><title>2026-12-07 · 3 contributions</title><g transform="translate(0 0) scale(0.86)"><g class="swim s1"><use href="#fish0" xlink:href="#fish0" x="0" y="0"/></g>
+</g>
+</g>
+<g transform="translate(358 474)" data-day="2026-12-08" data-count="0"><title>2026-12-08 · 0 contributions</title><g transform="translate(0 0) scale(0.86)"><circle r="2.6" fill="#40454e"/></g>
+</g>
+<g transform="translate(358 496)" data-day="2026-12-09" data-count="0"><title>2026-12-09 · 0 contributions</title><g transform="translate(0 0) scale(0.86)"><circle r="2.6" fill="#40454e"/></g>
+</g>
+<g transform="translate(358 518)" data-day="2026-12-10" data-count="0"><title>2026-12-10 · 0 contributions</title><g transform="translate(0 0) scale(0.86)"><circle r="2.6" fill="#40454e"/></g>
+</g>
+<g transform="translate(358 540)" data-day="2026-12-11" data-count="0"><title>2026-12-11 · 0 contributions</title><g transform="translate(0 0) scale(0.86)"><circle r="2.6" fill="#40454e"/></g>
+</g>
+<g transform="translate(358 562)" data-day="2026-12-12" data-count="11"><title>2026-12-12 · 11 contributions</title><g transform="translate(0 0) scale(0.86)"><g class="swim s2"><use href="#fish1" xlink:href="#fish1" x="0" y="0"/></g>
+</g>
+</g>
+<g transform="translate(36 600) scale(0.87)"><circle r="2.6" fill="#40454e"/></g>
+<text x="46" y="605" text-anchor="start" font-size="14" font-weight="400" class="muted" letter-spacing="0">0</text>
+<g transform="translate(90 600) scale(0.87)"><use href="#fish0" xlink:href="#fish0" x="0" y="0"/></g>
+<text x="106" y="605" text-anchor="start" font-size="14" font-weight="400" class="muted" letter-spacing="0">1+</text>
+<g transform="translate(153 600) scale(0.87)"><use href="#fish1" xlink:href="#fish1" x="0" y="0"/></g>
+<text x="169" y="605" text-anchor="start" font-size="14" font-weight="400" class="muted" letter-spacing="0">5+</text>
+<g transform="translate(220 600) scale(0.87)"><use href="#fish2" xlink:href="#fish2" x="0" y="0"/></g>
+<text x="236" y="605" text-anchor="start" font-size="14" font-weight="400" class="muted" letter-spacing="0">20+</text>
+<g transform="translate(293 600) scale(0.87)"><use href="#fish3" xlink:href="#fish3" x="0" y="0"/></g>
+<text x="309" y="605" text-anchor="start" font-size="14" font-weight="400" class="muted" letter-spacing="0">50+</text>
+</svg>
