@@ -50,8 +50,8 @@ def symbols(c):
     return ''.join(parts) + '<clipPath id="above"><rect x="-50" y="-40" width="500" height="170"/></clipPath>'
 
 
-def cat(c):
-    """A single small character with a curled tail and a paw wrapped around the rod."""
+def kitten(c):
+    """Pointed ears, open eyes, a tiny bell and a slim curling tail."""
     ink, paper, blue = c['ink'], c['paper'], c['blue']
     return f"""
     <g stroke="{ink}" stroke-width="2.8" fill="{paper}">
@@ -80,12 +80,61 @@ def cat(c):
           <path d="M80 51 L57 48 M80 57 L58 60 M142 51 L155 49 M142 57 L155 60" stroke-width="2.05"/>
         </g>
       </g>
+      {rod_and_paw()}
+    </g>"""
+
+
+def tabby(c):
+    """A round-cheeked kitten with soft ears, a striped tail and a neckerchief."""
+    ink, paper, blue = c['ink'], c['paper'], c['blue']
+    return f"""
+    <g stroke="{ink}" stroke-width="2.8" fill="{paper}">
+      <g class="tail">
+        <path d="M80 132 H53 C24 132 12 118 15 98
+          C16 88 24 79 35 77 C48 75 51 91 40 95
+          C25 100 33 117 58 115 L82 114Z"/>
+        <path d="M23 83 Q32 83 35 97 M15 103 Q23 99 32 104
+          M29 126 Q28 117 40 112 M47 131 Q44 123 52 116" fill="none" stroke-width="2.5"/>
+      </g>
+      <path d="M78 70 C69 81 56 92 56 110 Q56 132 80 132 H123
+        Q137 132 135 113 Q133 86 126 69Z"/>
+      <path d="M76 104 C85 101 95 106 94 119
+        C106 118 110 132 100 132 H80" fill="none"/>
+      <path d="M107 100 V123 Q107 132 115 132 H126
+        C137 132 134 119 122 119 L122 98"/>
+      <path d="M66 86 Q74 86 79 91 M60 96 Q66 96 70 100" fill="none"/>
+      <path d="M76 71 Q106 80 133 71 Q128 85 116 94
+        Q114 96 111 94 L79 79Z" fill="{blue}" stroke="{blue}" stroke-width="1.6"/>
+      <g class="head">
+        <path d="M62 37 C59 26 60 12 66 9 Q75 5 91 21
+          Q106 17 120 21 C128 14 138 9 143 13 Q149 19 146 37
+          C165 64 143 79 113 79 H98 C65 79 44 65 62 37Z"/>
+        <path d="M94 21 Q94 27 98 31 M106 20 V34 M118 21 Q119 26 115 31"
+              fill="none" stroke-width="3.35"/>
+        <g class="smile" stroke-width="3" fill="none">
+          <path d="M91 50 Q96 42 102 50 M125 50 Q131 42 136 50"/>
+        </g>
+        <g class="curious" fill="{ink}" stroke="none" opacity="0">
+          <ellipse cx="97" cy="48" rx="3" ry="3.7"/>
+          <ellipse cx="131" cy="48" rx="3" ry="3.7"/>
+        </g>
+        <g fill="none" stroke-width="2.3">
+          <path d="M106 58 Q109 64 114 57 Q118 64 122 58"/>
+          <path d="M111 54 Q114 53 117 54 L114 57Z" fill="{ink}"/>
+          <path d="M74 53 49 50 M75 60 52 64 M143 54 159 52 M142 60 158 64" stroke-width="2.05"/>
+        </g>
+      </g>
+      {rod_and_paw()}
+    </g>"""
+
+
+def rod_and_paw():
+    return """
       <path d="M132 109 Q208 -1 302 38" stroke-width="2.85" fill="none"/>
       <path d="M132 109 L144 92" stroke-width="4.8" fill="none"/>
       <path d="M123 86 C130 92 137 88 143 84
                C153 78 160 90 150 97 Q137 108 119 101" />
-      <path d="M145 88 L149 86" stroke-width="1.8" fill="none"/>
-    </g>"""
+      <path d="M145 88 L149 86" stroke-width="1.8" fill="none"/>"""
 
 
 def jump(c):
@@ -111,7 +160,7 @@ def jump(c):
     </g>"""
 
 
-def sketch(c):
+def sketch(c, character):
     ink, blue, rule = c['ink'], c['blue'], c['rule']
     water = f"""
     <g fill="none" stroke-width="2.15" stroke="{ink}">
@@ -126,5 +175,5 @@ def sketch(c):
         <path d="M296 125 A6 6 0 1 1 308 125 L308 129 H296Z" stroke="none" fill="{blue}"/>
       </g>
     </g>"""
-    return group(water + cat(c) + jump(c),
+    return group(water + character(c) + jump(c),
                  'stroke-linejoin="round" stroke-linecap="round"')

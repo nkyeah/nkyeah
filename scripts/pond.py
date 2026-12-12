@@ -11,7 +11,7 @@ from pathlib import Path
 from urllib.request import Request, urlopen
 from xml.etree import ElementTree as ET
 
-from drawing import at, group, palette, sketch, symbols, text, use
+from drawing import at, group, kitten, palette, sketch, symbols, tabby, text, use
 from motion import style
 
 COLUMNS = 26
@@ -79,10 +79,11 @@ def date_label(day):
 
 
 def fishing_pair(c, width, mobile):
-    # Mirror the same drawing around the pond. Each angler has its own clock.
+    # Shared pier and fishing gear, with a different cat on each bank.
     x, y, scale = (13, 10, .468) if mobile else (60, 14, 1.1)
-    side = at(x, y, sketch(c), scale)
-    return side + group(side, f'class="opposite" transform="translate({width} 0) scale(-1 1)"')
+    left = at(x, y, sketch(c, kitten), scale)
+    right = at(x, y, sketch(c, tabby), scale)
+    return left + group(right, f'class="opposite" transform="translate({width} 0) scale(-1 1)"')
 
 
 def school(days, best, c, mobile, top):
@@ -127,7 +128,7 @@ def date_range(days):
 def render(days, night, mobile=False):
     best = max(days, key=lambda d: d[1])
     title = 'GitHub contribution calendar'
-    desc = (f'{days[0][0]} to {days[-1][0]}. Two cats fish from opposite banks. '
+    desc = (f'{days[0][0]} to {days[-1][0]}. A kitten wearing a bell and a round-faced tabby fish from opposite banks. '
             'One column per week, Sunday at the top. A dot means no activity. '
             'Each fish represents one active day. Fish grow larger and turn '
             'from outlines to solid blue at 1, 5, 20 and 50 contributions.')

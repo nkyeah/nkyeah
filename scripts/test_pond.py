@@ -73,7 +73,12 @@ class PondTests(unittest.TestCase):
                                      [(str(d),n) for d,n in days])
                     self.assertEqual(len(cells), 182)
                     self.assertEqual(cells[-5].get('data-day'), '2028-02-29')
-                    self.assertEqual(len(root.findall('.//*[@class="head"]')), 2)
+                    heads = root.findall('.//*[@class="head"]')
+                    self.assertEqual(len(heads), 2)
+                    self.assertNotEqual(heads[0][0].get('d'), heads[1][0].get('d'))
+                    self.assertIsNotNone(heads[0].find('.//*[@class="eyes"]'))
+                    self.assertIsNotNone(heads[1].find('.//*[@class="smile"]'))
+                    self.assertIsNotNone(heads[1].find('.//*[@class="curious"]'))
                     self.assertEqual(len(root.findall('.//*[@class="jump"]')), 2)
                     labels = [e.text for e in root.findall('.//{*}text')]
                     for label in labels:

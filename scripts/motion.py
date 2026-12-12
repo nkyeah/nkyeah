@@ -24,6 +24,8 @@ def style(c):
                      13.5%,75.5%{transform:scaleY(.1)}}
     @keyframes watch{0%,29%,47%,100%{transform:rotate(0)}
                      35%,38%{transform:rotate(-5deg)}}
+    @keyframes smile{0%,31%,45%,100%{opacity:1}32%,44%{opacity:0}}
+    @keyframes curious{0%,31%,45%,100%{opacity:0}32%,44%{opacity:1}}
     @keyframes bob{0%,24%,41%,55%,100%{transform:translateY(0)}
                    13%,30%,44%,73%{transform:translateY(-2px)}
                    28%,42%,84%{transform:translateY(2px)}}
@@ -51,7 +53,8 @@ def style(c):
       .first{animation-delay:2.87s}.second{animation-delay:4.23s}
       .opposite .jump,.opposite .head,.opposite .bob{animation-delay:-5s}
       .opposite .first{animation-delay:-2.13s}.opposite .second{animation-delay:-.77s}
-      .opposite .eyes{animation-delay:-2s}
+      .smile{animation:smile 10s -5s infinite}
+      .curious{animation:curious 10s -5s infinite}
       .opposite .tail,.opposite .ripples{animation-delay:-1.75s}
       .pulse{animation:pulse 10s infinite}
       .swim{animation:floatFish 5s ease-in-out infinite}
