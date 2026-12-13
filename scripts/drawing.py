@@ -1,4 +1,4 @@
-"""Original monoline illustration and four contribution symbols for Commit Pond."""
+"""Monoline cats and yarn for the GitHub contribution chart."""
 from html import escape
 
 
@@ -16,38 +16,15 @@ def text(x, y, content, size=15, weight=400, color='muted', anchor='start', trac
             + escape(str(content)) + '</text>\n')
 
 
-def use(name, x=0, y=0):
-    return f'<use href="#{name}" xlink:href="#{name}" x="{x}" y="{y}"/>'
-
-
 def palette(night):
     colors = ({
         'paper': '#0d1117', 'ink': '#f5f5f7', 'muted': '#a6aab2', 'quiet': '#40454e',
-        'rule': '#353942', 'blue': '#409cff', 'bits': ('#8097b1','#78bafa','#539fff','#2689ff')
+        'blue': '#409cff', 'bits': ('#8097b1','#78bafa','#539fff','#2689ff')
     } if night else {
         'paper': '#ffffff', 'ink': '#1d1d1f', 'muted': '#68686e', 'quiet': '#d4d6dc',
-        'rule': '#d8dde4', 'blue': '#007aff', 'bits': ('#879eb7','#4099f0','#329aff','#0068df')
+        'blue': '#007aff', 'bits': ('#879eb7','#4099f0','#329aff','#0068df')
     })
     return colors
-
-
-def symbols(c):
-    # Widen the body and change from contour to solid at the two highest levels.
-    parts = []
-    for i, color in enumerate(c['bits']):
-        fill = c['paper'] if i < 2 else color
-        eye = color if i < 2 else c['paper']
-        scale = (.77, .88, .97, 1.07)[i]
-        w = (1.95, 1.85, 1.15, 1.30)[i]
-        fish = f"""
-          <path d="M4 0 C6 -1.2 7.2 -2.65 9.2 -3.7 Q10.3 -4.3 10 -2.9
-                   Q9.25 0 10 2.9 Q10.3 4.3 9.2 3.7 Q6.6 2.25 4 0Z"/>
-          <path d="M4.5 0 C1.4 -5.8 -5.35 -6.6 -9.55 -.85 Q-10.2 0 -9.55 .85
-                   C-5.35 6.6 1.4 5.8 4.5 0Z"/>
-          <circle cx="-5.6" cy="-.42" r="1.03" fill="{eye}" stroke="none"/>"""
-        parts.append(group(at(0, 0, fish, scale),
-                           f'id="fish{i}" stroke="{color}" stroke-width="{w}" fill="{fill}"'))
-    return ''.join(parts) + '<clipPath id="above"><rect x="-50" y="-40" width="500" height="170"/></clipPath>'
 
 
 def kitten(c):
@@ -80,7 +57,7 @@ def kitten(c):
           <path d="M80 51 L57 48 M80 57 L58 60 M142 51 L155 49 M142 57 L155 60" stroke-width="2.05"/>
         </g>
       </g>
-      {rod_and_paw()}
+      {paw()}
     </g>"""
 
 
@@ -124,56 +101,23 @@ def tabby(c):
           <path d="M74 53 49 50 M75 60 52 64 M143 54 159 52 M142 60 158 64" stroke-width="2.05"/>
         </g>
       </g>
-      {rod_and_paw()}
+      {paw()}
     </g>"""
 
 
-def rod_and_paw():
+def paw():
     return """
-      <path d="M132 109 Q208 -1 302 38" stroke-width="2.85" fill="none"/>
-      <path d="M132 109 L144 92" stroke-width="4.8" fill="none"/>
-      <path d="M123 86 C130 92 137 88 143 84
-               C153 78 160 90 150 97 Q137 108 119 101" />
-      <path d="M145 88 L149 86" stroke-width="1.8" fill="none"/>"""
+      <g class="bat">
+        <path d="M121 88 C136 92 143 83 148 74
+          C153 65 166 71 162 81 C156 97 145 106 121 105"/>
+        <path d="M154 76 L156 73" stroke-width="2"/>
+      </g>"""
 
 
-def jump(c):
-    # Keep the calendar symbols stationary while the independent fish leaps.
-    blue, paper = c['blue'], c['paper']
-    return f"""
-    <g clip-path="url(#above)">
-      <g class="jump" opacity="0" fill="{paper}" stroke="{blue}" stroke-width="2.7">
-        <path d="M8 0 Q13 -5 19 -7 Q21 -8 20 -5 Q18 0 20 5 Q21 8 19 7 Q13 5 8 0Z"/>
-        <path d="M9 0 C1 -14 -12 -11 -19 -1 Q-20 0 -19 1 C-12 11 1 14 9 0Z"/>
-        <circle cx="-11" cy="-1.5" r="1.85" fill="{blue}" stroke="none"/>
-      </g>
-      <g stroke="{blue}" stroke-width="2.1" fill="none">
-       <g transform="translate(320 129)"><path class="splash first" opacity="0"
-         d="M-12 -8 l-4 -4 M-6 -13 l-1.5 -5 M10 -9 l4 -5"/></g>
-       <g transform="translate(213 129)"><path class="splash second" opacity="0"
-         d="M-12 -8 l-4 -4 M-6 -13 l-1.5 -5 M10 -9 l4 -5"/></g>
-      </g>
-    </g>
-    <g fill="none" stroke="{blue}" stroke-width="1.65">
-      <g transform="translate(320 130)"><ellipse class="ring first" rx="23" ry="4" opacity="0"/></g>
-      <g transform="translate(213 130)"><ellipse class="ring second" rx="23" ry="4" opacity="0"/></g>
+def yarn(c, radius):
+    ball = f"""<g class="turn" stroke="{c['blue']}" fill="{c['paper']}" stroke-width="2.2">
+      <circle r="13"/>
+      <path d="M-12 -4 C-6 -4 2 -7 5 -12 M-12 3 C-6 2 6 -3 10 -8
+        M-5 12 Q-3 5 -8 2 M2 13 Q4 6 -2 0 M8 10 Q8 2 3 -3 M13 4 Q12 -2 8 -6" fill="none"/>
     </g>"""
-
-
-def sketch(c, character):
-    ink, blue, rule = c['ink'], c['blue'], c['rule']
-    water = f"""
-    <g fill="none" stroke-width="2.15" stroke="{ink}">
-      <path d="M-11 132 H169 Q177 132 177 140 V146" stroke-width="2.65"/>
-      <path d="M166 146 Q166 142 162 142 H128"/>
-      <path d="M196 130 H276 M327 130 H371 M270 138 H282 M321 138 H338"
-            stroke="{rule}" stroke-width="1.85"/>
-      <path d="M278 130 H292 M312 130 H326 M296 138 H308" stroke="{blue}" class="ripples"/>
-      <path d="M302 38 Q307 70 302 123" stroke-width="1.65"/>
-      <g class="bob">
-        <path d="M302 112 V120" stroke="{blue}" stroke-width="2.5"/>
-        <path d="M296 125 A6 6 0 1 1 308 125 L308 129 H296Z" stroke="none" fill="{blue}"/>
-      </g>
-    </g>"""
-    return group(water + character(c) + jump(c),
-                 'stroke-linejoin="round" stroke-linecap="round"')
+    return at(0, 0, ball, round(radius / 13, 4))

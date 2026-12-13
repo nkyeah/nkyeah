@@ -1,4 +1,4 @@
-name: Commit Pond
+name: Yarn Rally
 
 on:
   push:
@@ -41,7 +41,7 @@ jobs:
         shell: bash
         run: |
           set -euo pipefail
-          files=(pond.svg pond-dark.svg pond-mobile.svg pond-dark-mobile.svg)
+          files=(yarn.svg yarn-dark.svg yarn-mobile.svg yarn-dark-mobile.svg)
           for file in "${files[@]}"; do test -s "dist/$file"; done
 
           # Keep generated commits off the profile's main branch.
@@ -60,8 +60,8 @@ jobs:
           for file in "${files[@]}"; do cp "$GITHUB_WORKSPACE/dist/$file" "$file"; done
           git add -- "${files[@]}"
           if git diff --cached --quiet; then
-            echo 'The pond is up to date.'
+            echo 'The yarn chart is up to date.'
             exit 0
           fi
-          git commit --quiet -m "Refresh Commit Pond"
+          git commit --quiet -m "Refresh Yarn Rally"
           git push origin HEAD:refs/heads/pond-output

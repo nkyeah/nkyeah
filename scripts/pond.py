@@ -6,17 +6,18 @@ contribution count). Uses only the Python standard library.
 import argparse
 import datetime as dt
 import json
+import math
 import os
 from pathlib import Path
 from urllib.request import Request, urlopen
 from xml.etree import ElementTree as ET
 
-from drawing import at, group, kitten, palette, sketch, symbols, tabby, text, use
-from motion import style
+from drawing import at, group, kitten, palette, tabby, text, yarn
+from motion import animation
 
 COLUMNS = 26
 PROFILE_TZ = dt.timezone(dt.timedelta(hours=8))
-THRESHOLDS = (1, 5, 20, 50)
+BASELINE = 191
 MONTHS = 'Jan Feb Mar Apr May Jun Jul Aug Sep Oct Nov Dec'.split()
 QUERY = """
 query calendar($login: String!, $start: DateTime!, $end: DateTime!) {
@@ -47,7 +48,7 @@ def download(login):
     req = Request('https://api.github.com/graphql', json.dumps({
         'query': QUERY, 'variables': {'login': login, **dates}
     }).encode(), {'Authorization': 'Bearer ' + os.environ['GITHUB_TOKEN'],
-                  'Content-Type': 'application/json', 'User-Agent': 'commit-pond'})
+                  'Content-Type': 'application/json', 'User-Agent': 'yarn-rally'})
     with urlopen(req, timeout=30) as response:
         payload = json.load(response)
     if payload.get('errors'):
@@ -74,79 +75,49 @@ def calendar_window(raw):
     return [(day, by_day[day]) for day in dates]
 
 
-def date_label(day):
-    return f'{MONTHS[day.month-1]} {day.day}'
+def layout(values, mobile):
+    width, start, step, radius = (788, 194, 16, 10.5) if mobile else (960, 205, 22, 13)
+    xs = [start + i * step for i in range(COLUMNS)]
+    peak = max(values) or 1
+    # Square-root scaling keeps quiet weeks visible beside a busy one.
+    tops = [BASELINE - (10 + 99 * math.sqrt(n / peak) if n else 7.4) for n in values]
+    return width, xs, tops, radius
 
 
-def fishing_pair(c, width, mobile):
-    # Shared pier and fishing gear, with a different cat on each bank.
-    x, y, scale = (13, 10, .468) if mobile else (60, 14, 1.1)
-    left = at(x, y, sketch(c, kitten), scale)
-    right = at(x, y, sketch(c, tabby), scale)
-    return left + group(right, f'class="opposite" transform="translate({width} 0) scale(-1 1)"')
-
-
-def school(days, best, c, mobile, top):
-    labels, cells, months = [], [], []
-    x0, dx, dy = (58,25,22) if mobile else (105,32,26)
-    size = 13 if mobile else 16
-    for i, (day, n) in enumerate(days):
-        col, row = divmod(i,7)
-        x, y = x0 + dx*col, top + dy*row
-        if not i or day.day == 1:
-            if months and x - months[-1][0] < 40:
-                months.pop()
-            months.append((x, MONTHS[day.month-1]))
-        level = sum(n >= cutoff for cutoff in THRESHOLDS) - 1
-        if n:
-            glyph = group(use(f'fish{level}'),f'class="swim s{(row+col*2)%4}"')
-            if (day, n) == best:
-                glyph += (f'<ellipse rx="13" ry="10" class="pulse" fill="none" '
-                          f'stroke="{c["blue"]}" stroke-width="1.4" opacity="0"/>')
-        else:
-            glyph = f'<circle r="2.6" fill="{c["quiet"]}"/>'
-        description = f'{day.isoformat()} · {n} contribution' + ('' if n == 1 else 's')
-        cell = f'<title>{description}</title>' + at(0,0,glyph,.86 if mobile else 1)
-        cells.append(group(cell, f'transform="translate({x} {y})" data-day="{day}" data-count="{n}"'))
-    for x, month in months:
-        labels.append(text(x, top-dy, month, size, 500, anchor='middle', tracking=-.15))
-    for i, day_name in enumerate(('Mon','Wed','Fri')):
-        labels.append(text(17 if mobile else 42, top+(2*i+1)*dy+size*.34,
-                           day_name, size, tracking=-.12))
-    return ''.join(labels + cells)
-
-
-def date_range(days):
-    first, last = days[0][0], days[-1][0]
-    since = date_label(first)
-    if first.year != last.year:
-        since += f', {first.year}'
-    dates = f'{since} – {date_label(last)}, {last.year}'
-    return text(480, 429, dates, 16, anchor='middle', tracking=-.18)
-
-
-def render(days, night, mobile=False):
-    best = max(days, key=lambda d: d[1])
-    title = 'GitHub contribution calendar'
-    desc = (f'{days[0][0]} to {days[-1][0]}. A kitten wearing a bell and a round-faced tabby fish from opposite banks. '
-            'One column per week, Sunday at the top. A dot means no activity. '
-            'Each fish represents one active day. Fish grow larger and turn '
-            'from outlines to solid blue at 1, 5, 20 and 50 contributions.')
+def render(days, night=False, mobile=False):
+    weeks = [days[i:i + 7] for i in range(0, len(days), 7)]
+    totals = [sum(n for _, n in week) for week in weeks]
+    width, xs, tops, radius = layout(totals, mobile)
     c = palette(night)
-    if mobile:
-        width,height = 380,476
-        grid = school(days[:91],best,c,True,130) + school(days[91:],best,c,True,320)
-    else:
-        width,height = 960,450
-        grid = school(days,best,c,False,232) + date_range(days)
-    art = fishing_pair(c,width,mobile)
-    svg = (f'<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" '
-           f'viewBox="0 0 {width} {height}" width="{width}" height="{height}" '
-           'role="img" aria-labelledby="title desc" stroke-linejoin="round" stroke-linecap="round">\n'
-           f'<title id="title">{title}</title><desc id="desc">{desc}</desc>\n'
-           f'<defs>{symbols(c)}</defs>{style(c)}\n'
-           f'<rect width="{width}" height="{height}" fill="{c["paper"]}"/>\n'
-           + art + grid + '</svg>\n')
+    css, effects = animation(c, xs, tops, width, radius)
+    half = 4.8 if mobile else 6.6
+    art = []
+    for i, (week, n, x, y) in enumerate(zip(weeks, totals, xs, tops)):
+        first, last = week[0][0], week[-1][0]
+        if n:
+            color = c['bits'][sum(n >= step for step in (6, 35, 130))]
+            bar = (f'<rect x="{x - half:.1f}" y="{y:.2f}" width="{2 * half}" '
+                   f'height="{BASELINE - y:.2f}" rx="{half}" fill="{color}"/>')
+        else:
+            bar = f'<circle cx="{x}" cy="{BASELINE - 3.8}" r="3.6" fill="{c["quiet"]}"/>'
+        art.append(group(f'<title>{first} to {last} · {n}</title>' + bar,
+                         f'data-week="{i}" data-total="{n}"'))
+        if i and first.month != weeks[i - 1][0][0].month:
+            art.append(text(x, 217, MONTHS[first.month - 1], 17 if mobile else 14,
+                            500, 'muted', 'middle', -.1))
+
+    art.append(at(4, 59, kitten(c)))
+    art.append(group(at(4, 59, tabby(c)), f'class="other" transform="translate({width} 0) scale(-1 1)"'))
+    art.append(f'<path d="M15 {BASELINE}H170 M{width - 170} {BASELINE}H{width - 15}" '
+               f'fill="none" stroke="{c["ink"]}" stroke-width="2.7"/>')
+    art.append(effects)
+    # A safe static position when animation is disabled.
+    art.append(group(yarn(c, radius), f'class="roll" transform="translate({width // 2} 52)"'))
+    svg = (f'<svg xmlns="http://www.w3.org/2000/svg" width="{width}" height="238" '
+           f'viewBox="0 0 {width} 238" role="img" stroke-linecap="round" stroke-linejoin="round">'
+           '<title>Two kittens playing with yarn across 26 weeks of GitHub contributions</title>'
+           f'{css}<rect width="{width}" height="238" fill="{c["paper"]}"/>\n'
+           + ''.join(art) + '</svg>\n')
     ET.fromstring(svg)
     return svg
 
@@ -162,7 +133,7 @@ def main():
     print(f'{days[0][0]} to {days[-1][0]}: {sum(n for _, n in days)} contributions, '
           f'{sum(n > 0 for _,n in days)} active days.')
     args.out.mkdir(parents=True, exist_ok=True)
-    for night,filename in ((False,'pond.svg'),(True,'pond-dark.svg')):
+    for night,filename in ((False, 'yarn.svg'), (True, 'yarn-dark.svg')):
         for mobile in (False,True):
             target = filename.replace('.svg','-mobile.svg') if mobile else filename
             (args.out/target).write_text(render(days,night,mobile),encoding='utf-8')
