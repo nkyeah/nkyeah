@@ -1,5 +1,3 @@
-
-
 [![Typing SVG](https://readme-typing-svg.herokuapp.com?size=30&lines=Hi%20I'm%20nkyeah)](https://git.io/typing-svg)
 
 <picture>
