@@ -1,4 +1,4 @@
-[![Typing SVG](https://readme-typing-svg.herokuapp.com?size=30&lines=Hi%20I'm%20nkyeah)](https://git.io/typing-svg)
+[![Hi, I'm nkyeah.](https://readme-typing-svg.herokuapp.com?size=30&lines=Hi%20I'm%20nkyeah)](https://git.io/typing-svg)
 
 <picture>
   <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/nkyeah/nkyeah/refs/heads/pond-output/yarn-dark-mobile.svg" />
