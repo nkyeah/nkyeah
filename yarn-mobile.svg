@@ -56,7 +56,7 @@
 <text x="546" y="217" text-anchor="middle" font-size="17" font-weight="500" class="muted" letter-spacing="-0.1">Dec</text>
 <g data-week="23" data-total="25"><title>2026-12-13 to 2026-12-19 · 25</title><rect x="557.2" y="160.03" width="9.6" height="30.97" rx="4.8" fill="#4099f0"/></g>
 <g data-week="24" data-total="64"><title>2026-12-20 to 2026-12-26 · 64</title><rect x="573.2" y="147.44" width="9.6" height="43.56" rx="4.8" fill="#329aff"/></g>
-<g data-week="25" data-total="0"><title>2026-12-27 to 2026-12-27 · 0</title><circle cx="594" cy="187.2" r="3.6" fill="#d4d6dc"/></g>
+<g data-week="25" data-total="111"><title>2026-12-27 to 2026-12-28 · 111</title><rect x="589.2" y="136.81" width="9.6" height="54.19" rx="4.8" fill="#329aff"/></g>
 <g transform="translate(4 59) scale(1)">
     <g stroke="#1d1d1f" stroke-width="2.8" fill="#ffffff">
       <path class="tail" d="M78 119 C59 125 27 120 31 104
