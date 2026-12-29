@@ -1,4 +1,4 @@
-[![Hi, I'm nkyeah. Artificial Intelligence Student](https://readme-typing-svg.herokuapp.com?size=42&width=820&height=66&duration=3500&pause=1200&repeat=true&lines=Hi%2C%20I%27m%20nkyeah.;Artificial%20Intelligence%20Student)](https://git.io/typing-svg)
+[![Hi, I'm nkyeah. Artificial Intelligence Student at CSU](https://readme-typing-svg.herokuapp.com?size=42&width=1000&height=66&duration=3500&pause=1200&repeat=true&lines=Hi%2C%20I%27m%20nkyeah.;Artificial%20Intelligence%20Student%20at%20CSU)](https://git.io/typing-svg)
 
 <picture>
   <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/nkyeah/nkyeah/refs/heads/pond-output/yarn-dark-mobile.svg" />
